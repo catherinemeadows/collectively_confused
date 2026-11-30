@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T14:10:17.047901+00:00",
+  "generated_at": "2026-11-30T14:40:36.758723+00:00",
   "departure": "KNDZ",
   "airports": {
     "KBFM": {
@@ -101,6 +101,17 @@
       "altimeter_display": "30.13 inHg",
       "observation_time": 1796046960
     },
+    "KNPA": {
+      "raw_metar": "METAR KNPA 301356Z 36007KT 10SM BKN250 11/06 A3014 RMK AO2 SLP208 T01110061 $",
+      "flight_category": "VFR",
+      "visibility_sm": 10.0,
+      "visibility_display": "10+ SM",
+      "ceiling_ft_agl": 25000.0,
+      "ceiling_display": "25,000 ft AGL",
+      "wind_display": "360\u00b0 @ 7 kt",
+      "altimeter_display": "30.14 inHg",
+      "observation_time": 1796046960
+    },
     "KPNS": {
       "raw_metar": "METAR KPNS 301353Z AUTO 36007G17KT 10SM CLR 11/06 A3013 RMK AO2 SLP206 T01110061",
       "flight_category": "VFR",
@@ -133,22 +144,11 @@
       "wind_display": "350\u00b0 @ 8 kt",
       "altimeter_display": "30.10 inHg",
       "observation_time": 1796046780
-    },
-    "KNPA": {
-      "raw_metar": "METAR KNPA 301356Z 36007KT 10SM BKN250 11/06 A3014 RMK AO2 SLP208 T01110061 $",
-      "flight_category": "VFR",
-      "visibility_sm": 10.0,
-      "visibility_display": "10+ SM",
-      "ceiling_ft_agl": 25000.0,
-      "ceiling_display": "25,000 ft AGL",
-      "wind_display": "360\u00b0 @ 7 kt",
-      "altimeter_display": "30.14 inHg",
-      "observation_time": 1796046960
     }
   },
   "tafs": {
     "KNSE": {
-      "raw_taf": "TAF COR KNSE 301300Z 3013/0107 35008KT 9999 BKN250 QNH3011INS FM301700 01008KT 9999 SCT035 BKN250 QNH3009INS TEMPO 3017/3022 SCT020 BKN035 BKN250 FM010100 02006KT 9999 BKN250 QNH3015INS TX16/3019Z TN09/3014Z COR 1326 FN20071"
+      "raw_taf": "TAF KNSE 300600Z 3007/0107 33010G20KT 9999 VCSH BKN010 OVC040 QNH2984INS FM301400 36010KT 9999 SCT010 BKN040 BKN160 QNH2998INS FM301800 VRB06KT 9999 FEW010 SCT040 SCT160 QNH2999INS AUTOMATED SENSOR METWATCH 3007 TIL 3012 TX14/3017Z TN06/0106Z FN00319"
     },
     "KNDZ": {
       "raw_taf": "TAF unavailable"
