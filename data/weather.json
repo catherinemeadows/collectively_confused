@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T05:10:24.518480+00:00",
+  "generated_at": "2026-11-30T05:40:14.902595+00:00",
   "departure": "KNDZ",
   "airports": {
     "KBFM": {
@@ -25,15 +25,15 @@
       "observation_time": 1796014380
     },
     "KDHN": {
-      "raw_metar": "METAR KDHN 300453Z AUTO 29013G19KT 10SM FEW010 BKN038 OVC110 19/17 A2993 RMK AO1 SLP133 T01940172",
-      "flight_category": "VFR",
+      "raw_metar": "SPECI KDHN 300529Z AUTO 30018G28KT 10SM SCT017 BKN022 OVC110 17/13 A2995 RMK AO1 PK WND 32028/0522 T01720133",
+      "flight_category": "MVFR",
       "visibility_sm": 10.0,
       "visibility_display": "10+ SM",
-      "ceiling_ft_agl": 3800.0,
-      "ceiling_display": "3,800 ft AGL",
-      "wind_display": "290\u00b0 @ 13 kt G19",
-      "altimeter_display": "29.93 inHg",
-      "observation_time": 1796014380
+      "ceiling_ft_agl": 2200.0,
+      "ceiling_display": "2,200 ft AGL",
+      "wind_display": "300\u00b0 @ 18 kt G28",
+      "altimeter_display": "29.95 inHg",
+      "observation_time": 1796016540
     },
     "KGPT": {
       "raw_metar": "METAR KGPT 300453Z 33008KT 10SM CLR 13/06 A3003 RMK AO2 SLP169 T01280061",
@@ -46,38 +46,27 @@
       "altimeter_display": "30.03 inHg",
       "observation_time": 1796014380
     },
-    "KHSA": {
-      "raw_metar": "METAR KHSA 300150Z 32008KT 10SM SCT070 17/08 A2996",
-      "flight_category": "VFR",
-      "visibility_sm": 10.0,
-      "visibility_display": "10+ SM",
-      "ceiling_ft_agl": null,
-      "ceiling_display": "No BKN/OVC ceiling reported",
-      "wind_display": "320\u00b0 @ 8 kt",
-      "altimeter_display": "29.96 inHg",
-      "observation_time": 1796003400
-    },
     "KJKA": {
-      "raw_metar": "METAR KJKA 300455Z AUTO 32010G16KT 300V360 10SM CLR 16/10 A2998 RMK AO2",
+      "raw_metar": "METAR KJKA 300515Z AUTO 33012G18KT 10SM CLR 16/10 A2998 RMK AO2",
       "flight_category": "VFR",
       "visibility_sm": 10.0,
       "visibility_display": "10+ SM",
       "ceiling_ft_agl": null,
       "ceiling_display": "No BKN/OVC ceiling reported",
-      "wind_display": "320\u00b0 @ 10 kt G16",
+      "wind_display": "330\u00b0 @ 12 kt G18",
       "altimeter_display": "29.98 inHg",
-      "observation_time": 1796014500
+      "observation_time": 1796015700
     },
     "KMAI": {
-      "raw_metar": "METAR KMAI 300453Z AUTO 25011KT 10SM BKN014 OVC020 21/19 A2991 RMK AO1 SLP127 T02060194",
+      "raw_metar": "SPECI KMAI 300507Z AUTO 26008KT 10SM BKN016 BKN021 OVC045 21/19 A2991 RMK AO1 T02060194",
       "flight_category": "MVFR",
       "visibility_sm": 10.0,
       "visibility_display": "10+ SM",
-      "ceiling_ft_agl": 1400.0,
-      "ceiling_display": "1,400 ft AGL",
-      "wind_display": "250\u00b0 @ 11 kt",
+      "ceiling_ft_agl": 1600.0,
+      "ceiling_display": "1,600 ft AGL",
+      "wind_display": "260\u00b0 @ 8 kt",
       "altimeter_display": "29.91 inHg",
-      "observation_time": 1796014380
+      "observation_time": 1796015220
     },
     "KMOB": {
       "raw_metar": "METAR KMOB 300456Z 32008G17KT 10SM CLR 13/07 A3002 RMK AO2 SLP165 T01280067 $",
@@ -144,6 +133,17 @@
       "wind_display": "220\u00b0 @ 6 kt",
       "altimeter_display": "29.92 inHg",
       "observation_time": 1796014380
+    },
+    "KHSA": {
+      "raw_metar": "METAR KHSA 300150Z 32008KT 10SM SCT070 17/08 A2996",
+      "flight_category": "VFR",
+      "visibility_sm": 10.0,
+      "visibility_display": "10+ SM",
+      "ceiling_ft_agl": null,
+      "ceiling_display": "No BKN/OVC ceiling reported",
+      "wind_display": "320\u00b0 @ 8 kt",
+      "altimeter_display": "29.96 inHg",
+      "observation_time": 1796003400
     }
   },
   "tafs": {
