@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T00:10:16.852234+00:00",
+  "generated_at": "2026-12-02T00:40:25.036599+00:00",
   "departure": "KNDZ",
   "airports": {
     "KBFM": {
@@ -124,15 +124,15 @@
       "observation_time": 1796169180
     },
     "KPQL": {
-      "raw_metar": "METAR KPQL 012353Z 00000KT 10SM CLR 09/09 A3016 RMK AO2 SLP214 T00940089 10194 20094 53010",
-      "flight_category": "VFR",
-      "visibility_sm": 10.0,
-      "visibility_display": "10+ SM",
+      "raw_metar": "SPECI KPQL 020025Z 00000KT 1 3/4SM BR CLR 08/08 A3018 RMK AO2 VIS 3/4V5 T00780078",
+      "flight_category": "IFR",
+      "visibility_sm": 1.75,
+      "visibility_display": "1.75 SM",
       "ceiling_ft_agl": null,
       "ceiling_display": "No BKN/OVC ceiling reported",
       "wind_display": "Calm",
-      "altimeter_display": "30.16 inHg",
-      "observation_time": 1796169180
+      "altimeter_display": "30.18 inHg",
+      "observation_time": 1796171100
     },
     "KTLH": {
       "raw_metar": "METAR KTLH 012353Z 00000KT 10SM CLR 13/09 A3014 RMK AO2 SLP205 T01280094 10211 20128 51008",
@@ -159,34 +159,30 @@
     "matches": [],
     "active_sigmets": [
       {
-        "label": "WSUS31 KKCI 012355\nMKCE WST 012355\nCONVECTIVE SIGMET 40E\nVALID UNTIL 0055Z\nFL AND CSTL WTRS\nFROM 100NE TRV-170ENE TRV-120E PBI-20WNW MIA-30NE RSW-100NE TRV\nAREA EMBD TS MOV FROM 23025KT. TOPS TO FL450.",
+        "label": "WSUS33 KKCI 020009\nMKCW WST 020009\nCONVECTIVE SIGMET 29W\nVALID UNTIL 0055Z\nAZ\nFROM 20NNE DRK-30N PHX-40W PHX-40WSW DRK-20NNE DRK\nAREA TS MOV FROM 18030KT. TOPS TO FL350.\n...UPDT FOR NEW TS ACTIVITY...",
         "geometry": {
           "type": "Polygon",
           "coordinates": [
             [
               [
-                -79.147,
-                28.85
+                -112.328,
+                35.008
               ],
               [
-                -77.52,
-                28.753
+                -112.02,
+                33.929
               ],
               [
-                -77.856,
-                26.663
+                -112.817,
+                33.427
               ],
               [
-                -80.643,
-                25.924
+                -113.223,
+                34.438
               ],
               [
-                -81.384,
-                26.882
-              ],
-              [
-                -79.147,
-                28.85
+                -112.328,
+                35.008
               ]
             ]
           ]
@@ -194,121 +190,23 @@
         "properties": {
           "icaoId": "KKCI",
           "airSigmetType": "SIGMET",
-          "alphaChar": "E",
+          "alphaChar": "W",
           "hazard": "CONVECTIVE",
-          "seriesId": "40E",
-          "validTimeFrom": "2026-12-01T23:55:00.000Z",
-          "validTimeTo": "2026-12-02T00:55:00.000Z",
-          "severity": 5,
-          "altitudeHi1": 45000,
-          "altitudeHi2": 45000,
-          "altitudeLow1": null,
-          "altitudeLow2": null,
-          "movementDir": 230,
-          "movementSpd": 25,
-          "rawAirSigmet": "WSUS31 KKCI 012355\nMKCE WST 012355\nCONVECTIVE SIGMET 40E\nVALID UNTIL 0055Z\nFL AND CSTL WTRS\nFROM 100NE TRV-170ENE TRV-120E PBI-20WNW MIA-30NE RSW-100NE TRV\nAREA EMBD TS MOV FROM 23025KT. TOPS TO FL450."
-        }
-      },
-      {
-        "label": "WSUS31 KKCI 012355\nMKCE WST 012355\nCONVECTIVE SIGMET 41E\nVALID UNTIL 0055Z\nFL GA CSTL WTRS\nFROM 130ENE CRG-170ENE TRV-100NE TRV-50NE TRV-30E OMN-130ENE CRG\nAREA EMBD TS MOV FROM 22015KT. TOPS TO FL380.",
-        "geometry": {
-          "type": "Polygon",
-          "coordinates": [
-            [
-              [
-                -79.183,
-                31.164
-              ],
-              [
-                -77.52,
-                28.753
-              ],
-              [
-                -79.147,
-                28.85
-              ],
-              [
-                -79.822,
-                28.267
-              ],
-              [
-                -80.538,
-                29.299
-              ],
-              [
-                -79.183,
-                31.164
-              ]
-            ]
-          ]
-        },
-        "properties": {
-          "icaoId": "KKCI",
-          "airSigmetType": "SIGMET",
-          "alphaChar": "E",
-          "hazard": "CONVECTIVE",
-          "seriesId": "41E",
-          "validTimeFrom": "2026-12-01T23:55:00.000Z",
-          "validTimeTo": "2026-12-02T00:55:00.000Z",
-          "severity": 5,
-          "altitudeHi1": 38000,
-          "altitudeHi2": 38000,
-          "altitudeLow1": null,
-          "altitudeLow2": null,
-          "movementDir": 220,
-          "movementSpd": 15,
-          "rawAirSigmet": "WSUS31 KKCI 012355\nMKCE WST 012355\nCONVECTIVE SIGMET 41E\nVALID UNTIL 0055Z\nFL GA CSTL WTRS\nFROM 130ENE CRG-170ENE TRV-100NE TRV-50NE TRV-30E OMN-130ENE CRG\nAREA EMBD TS MOV FROM 22015KT. TOPS TO FL380."
-        }
-      },
-      {
-        "label": "WSUS31 KKCI 012355\nMKCE WST 012355\nCONVECTIVE SIGMET 42E\nVALID UNTIL 0055Z\nFL AND CSTL WTRS\nFROM 20E MIA-40SE MIA-50SW MIA-40WSW MIA-20E MIA\nDMSHG AREA TS MOV FROM 25010KT. TOPS TO FL350.",
-        "geometry": {
-          "type": "Polygon",
-          "coordinates": [
-            [
-              [
-                -79.93,
-                25.8
-              ],
-              [
-                -79.779,
-                25.329
-              ],
-              [
-                -80.95,
-                25.21
-              ],
-              [
-                -80.979,
-                25.538
-              ],
-              [
-                -79.93,
-                25.8
-              ]
-            ]
-          ]
-        },
-        "properties": {
-          "icaoId": "KKCI",
-          "airSigmetType": "SIGMET",
-          "alphaChar": "E",
-          "hazard": "CONVECTIVE",
-          "seriesId": "42E",
-          "validTimeFrom": "2026-12-01T23:55:00.000Z",
+          "seriesId": "29W",
+          "validTimeFrom": "2026-12-02T00:09:00.000Z",
           "validTimeTo": "2026-12-02T00:55:00.000Z",
           "severity": 5,
           "altitudeHi1": 35000,
           "altitudeHi2": 35000,
           "altitudeLow1": null,
           "altitudeLow2": null,
-          "movementDir": 250,
-          "movementSpd": 10,
-          "rawAirSigmet": "WSUS31 KKCI 012355\nMKCE WST 012355\nCONVECTIVE SIGMET 42E\nVALID UNTIL 0055Z\nFL AND CSTL WTRS\nFROM 20E MIA-40SE MIA-50SW MIA-40WSW MIA-20E MIA\nDMSHG AREA TS MOV FROM 25010KT. TOPS TO FL350."
+          "movementDir": 180,
+          "movementSpd": 30,
+          "rawAirSigmet": "WSUS33 KKCI 020009\nMKCW WST 020009\nCONVECTIVE SIGMET 29W\nVALID UNTIL 0055Z\nAZ\nFROM 20NNE DRK-30N PHX-40W PHX-40WSW DRK-20NNE DRK\nAREA TS MOV FROM 18030KT. TOPS TO FL350.\n...UPDT FOR NEW TS ACTIVITY..."
         }
       },
       {
-        "label": "WSUS33 KKCI 012355\nMKCW WST 012355\nCONVECTIVE SIGMET 26W\nVALID UNTIL 0055Z\nNV CA AND CA CSTL WTRS\nFROM 70SW ILC-30W BZA-50SW MZB-LAX-70SW ILC\nAREA EMBD TS MOV FROM 20040KT. TOPS TO FL270.",
+        "label": "WSUS33 KKCI 020009\nMKCW WST 020009\nCONVECTIVE SIGMET 26W\nVALID UNTIL 0055Z\nNV CA AND CA CSTL WTRS\nFROM 70SW ILC-30W BZA-50SW MZB-LAX-70SW ILC\nAREA EMBD TS MOV FROM 20040KT. TOPS TO FL270.",
         "geometry": {
           "type": "Polygon",
           "coordinates": [
@@ -342,7 +240,7 @@
           "alphaChar": "W",
           "hazard": "CONVECTIVE",
           "seriesId": "26W",
-          "validTimeFrom": "2026-12-01T23:55:00.000Z",
+          "validTimeFrom": "2026-12-02T00:09:00.000Z",
           "validTimeTo": "2026-12-02T00:55:00.000Z",
           "severity": 5,
           "altitudeHi1": 27000,
@@ -351,11 +249,11 @@
           "altitudeLow2": null,
           "movementDir": 200,
           "movementSpd": 40,
-          "rawAirSigmet": "WSUS33 KKCI 012355\nMKCW WST 012355\nCONVECTIVE SIGMET 26W\nVALID UNTIL 0055Z\nNV CA AND CA CSTL WTRS\nFROM 70SW ILC-30W BZA-50SW MZB-LAX-70SW ILC\nAREA EMBD TS MOV FROM 20040KT. TOPS TO FL270."
+          "rawAirSigmet": "WSUS33 KKCI 020009\nMKCW WST 020009\nCONVECTIVE SIGMET 26W\nVALID UNTIL 0055Z\nNV CA AND CA CSTL WTRS\nFROM 70SW ILC-30W BZA-50SW MZB-LAX-70SW ILC\nAREA EMBD TS MOV FROM 20040KT. TOPS TO FL270."
         }
       },
       {
-        "label": "WSUS33 KKCI 012355\nMKCW WST 012355\nCONVECTIVE SIGMET 27W\nVALID UNTIL 0055Z\nCA AND CSTL WTRS\nFROM 90WNW RZS-40SSW RZS-130SSW RZS-120SW RZS-90WNW RZS\nAREA TS MOV FROM 36010KT. TOPS TO FL250.",
+        "label": "WSUS33 KKCI 020009\nMKCW WST 020009\nCONVECTIVE SIGMET 27W\nVALID UNTIL 0055Z\nCA AND CSTL WTRS\nFROM 90WNW RZS-40SSW RZS-130SSW RZS-120SW RZS-90WNW RZS\nAREA TS MOV FROM 36010KT. TOPS TO FL250.",
         "geometry": {
           "type": "Polygon",
           "coordinates": [
@@ -389,7 +287,7 @@
           "alphaChar": "W",
           "hazard": "CONVECTIVE",
           "seriesId": "27W",
-          "validTimeFrom": "2026-12-01T23:55:00.000Z",
+          "validTimeFrom": "2026-12-02T00:09:00.000Z",
           "validTimeTo": "2026-12-02T00:55:00.000Z",
           "severity": 5,
           "altitudeHi1": 25000,
@@ -398,11 +296,11 @@
           "altitudeLow2": null,
           "movementDir": 0,
           "movementSpd": 10,
-          "rawAirSigmet": "WSUS33 KKCI 012355\nMKCW WST 012355\nCONVECTIVE SIGMET 27W\nVALID UNTIL 0055Z\nCA AND CSTL WTRS\nFROM 90WNW RZS-40SSW RZS-130SSW RZS-120SW RZS-90WNW RZS\nAREA TS MOV FROM 36010KT. TOPS TO FL250."
+          "rawAirSigmet": "WSUS33 KKCI 020009\nMKCW WST 020009\nCONVECTIVE SIGMET 27W\nVALID UNTIL 0055Z\nCA AND CSTL WTRS\nFROM 90WNW RZS-40SSW RZS-130SSW RZS-120SW RZS-90WNW RZS\nAREA TS MOV FROM 36010KT. TOPS TO FL250."
         }
       },
       {
-        "label": "WSUS33 KKCI 012355\nMKCW WST 012355\nCONVECTIVE SIGMET 28W\nVALID UNTIL 0055Z\nAZ UT NV CA\nFROM 40SE ILC-30SE PGS-30W BZA-70SW ILC-40SE ILC\nAREA TS MOV FROM 18030KT. TOPS TO FL330.",
+        "label": "WSUS33 KKCI 020009\nMKCW WST 020009\nCONVECTIVE SIGMET 28W\nVALID UNTIL 0055Z\nAZ UT NV CA\nFROM 40SE ILC-30SE PGS-30W BZA-70SW ILC-40SE ILC\nAREA TS MOV FROM 18030KT. TOPS TO FL330.",
         "geometry": {
           "type": "Polygon",
           "coordinates": [
@@ -436,7 +334,7 @@
           "alphaChar": "W",
           "hazard": "CONVECTIVE",
           "seriesId": "28W",
-          "validTimeFrom": "2026-12-01T23:55:00.000Z",
+          "validTimeFrom": "2026-12-02T00:09:00.000Z",
           "validTimeTo": "2026-12-02T00:55:00.000Z",
           "severity": 5,
           "altitudeHi1": 33000,
@@ -445,7 +343,7 @@
           "altitudeLow2": null,
           "movementDir": 180,
           "movementSpd": 30,
-          "rawAirSigmet": "WSUS33 KKCI 012355\nMKCW WST 012355\nCONVECTIVE SIGMET 28W\nVALID UNTIL 0055Z\nAZ UT NV CA\nFROM 40SE ILC-30SE PGS-30W BZA-70SW ILC-40SE ILC\nAREA TS MOV FROM 18030KT. TOPS TO FL330."
+          "rawAirSigmet": "WSUS33 KKCI 020009\nMKCW WST 020009\nCONVECTIVE SIGMET 28W\nVALID UNTIL 0055Z\nAZ UT NV CA\nFROM 40SE ILC-30SE PGS-30W BZA-70SW ILC-40SE ILC\nAREA TS MOV FROM 18030KT. TOPS TO FL330."
         }
       }
     ]
