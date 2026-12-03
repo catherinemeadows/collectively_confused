@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T06:10:16.663331+00:00",
+  "generated_at": "2026-12-03T06:40:27.468996+00:00",
   "departure": "KNDZ",
   "airports": {
     "KBFM": {
@@ -14,15 +14,15 @@
       "observation_time": 1796277720
     },
     "KCEW": {
-      "raw_metar": "METAR KCEW 030553Z AUTO 00000KT 6SM BR CLR 08/08 A3022 RMK AO2 SLP232 T00830083 10128 20083 402110022 51003",
-      "flight_category": "VFR",
-      "visibility_sm": 6.0,
-      "visibility_display": "6 SM",
-      "ceiling_ft_agl": null,
-      "ceiling_display": "No BKN/OVC ceiling reported",
+      "raw_metar": "SPECI KCEW 030623Z AUTO 00000KT 3SM BR BKN012 08/08 A3022 RMK AO2 T00830083",
+      "flight_category": "MVFR",
+      "visibility_sm": 3.0,
+      "visibility_display": "3 SM",
+      "ceiling_ft_agl": 1200.0,
+      "ceiling_display": "1,200 ft AGL",
       "wind_display": "Calm",
       "altimeter_display": "30.22 inHg",
-      "observation_time": 1796277180
+      "observation_time": 1796278980
     },
     "KDHN": {
       "raw_metar": "METAR KDHN 030553Z 11005KT 10SM BKN017 13/12 A3023 RMK AO1 SLP235 T01280122 10150 20111 402110056 58002",
@@ -58,26 +58,26 @@
       "observation_time": 1796266200
     },
     "KJKA": {
-      "raw_metar": "METAR KJKA 030555Z AUTO 00000KT 2 1/2SM BR CLR 10/10 A3016 RMK AO2 VIS 1 1/2V5",
-      "flight_category": "IFR",
-      "visibility_sm": 2.5,
-      "visibility_display": "2.5 SM",
+      "raw_metar": "METAR KJKA 030615Z AUTO 00000KT 10SM CLR 12/12 A3015 RMK AO2",
+      "flight_category": "VFR",
+      "visibility_sm": 10.0,
+      "visibility_display": "10+ SM",
       "ceiling_ft_agl": null,
       "ceiling_display": "No BKN/OVC ceiling reported",
       "wind_display": "Calm",
-      "altimeter_display": "30.16 inHg",
-      "observation_time": 1796277300
+      "altimeter_display": "30.15 inHg",
+      "observation_time": 1796278500
     },
     "KMAI": {
-      "raw_metar": "METAR KMAI 030553Z AUTO 00000KT 3SM BR OVC011 14/14 A3020 RMK AO1 SLP226 T01440139 10156 20106 402060050 55000",
-      "flight_category": "MVFR",
-      "visibility_sm": 3.0,
-      "visibility_display": "3 SM",
-      "ceiling_ft_agl": 1100.0,
-      "ceiling_display": "1,100 ft AGL",
-      "wind_display": "Calm",
+      "raw_metar": "SPECI KMAI 030620Z AUTO 08003KT 2 1/2SM BR OVC009 14/14 A3020 RMK AO1 T01440139",
+      "flight_category": "IFR",
+      "visibility_sm": 2.5,
+      "visibility_display": "2.5 SM",
+      "ceiling_ft_agl": 900.0,
+      "ceiling_display": "900 ft AGL",
+      "wind_display": "080\u00b0 @ 3 kt",
       "altimeter_display": "30.20 inHg",
-      "observation_time": 1796277180
+      "observation_time": 1796278800
     },
     "KMOB": {
       "raw_metar": "METAR KMOB 030556Z AUTO 7SM CLR 11/11 A3017 RMK AO2 SLP215 T01110106 10144 20094 402060039 58004",
@@ -124,26 +124,26 @@
       "observation_time": 1796277180
     },
     "KPQL": {
-      "raw_metar": "METAR KPQL 030553Z AUTO 00000KT 1/4SM FG VV004 08/08 A3016 RMK AO2 SLP215 T00780078 10106 20067 402110017 57006",
+      "raw_metar": "SPECI KPQL 030627Z AUTO 00000KT 1SM BR VV002 08/08 A3015 RMK AO2 T00780078",
       "flight_category": "LIFR",
-      "visibility_sm": 0.25,
-      "visibility_display": "0.25 SM",
+      "visibility_sm": 1.0,
+      "visibility_display": "1 SM",
       "ceiling_ft_agl": null,
       "ceiling_display": "No BKN/OVC ceiling reported",
       "wind_display": "Calm",
-      "altimeter_display": "30.16 inHg",
-      "observation_time": 1796277180
+      "altimeter_display": "30.15 inHg",
+      "observation_time": 1796279220
     },
     "KTLH": {
-      "raw_metar": "METAR KTLH 030553Z AUTO 09005KT 9SM OVC005 17/16 A3020 RMK AO2 SLP225 T01670156 10178 20167 56003",
-      "flight_category": "IFR",
-      "visibility_sm": 9.0,
-      "visibility_display": "9 SM",
-      "ceiling_ft_agl": 500.0,
-      "ceiling_display": "500 ft AGL",
-      "wind_display": "090\u00b0 @ 5 kt",
+      "raw_metar": "SPECI KTLH 030609Z AUTO 10005KT 6SM BR OVC004 16/16 A3020 RMK AO2 T01610156",
+      "flight_category": "LIFR",
+      "visibility_sm": 6.0,
+      "visibility_display": "6 SM",
+      "ceiling_ft_agl": 400.0,
+      "ceiling_display": "400 ft AGL",
+      "wind_display": "100\u00b0 @ 5 kt",
       "altimeter_display": "30.20 inHg",
-      "observation_time": 1796277180
+      "observation_time": 1796278140
     }
   },
   "tafs": {
