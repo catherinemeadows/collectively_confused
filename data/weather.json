@@ -1,17 +1,28 @@
 {
-  "generated_at": "2026-12-04T02:10:35.076068+00:00",
+  "generated_at": "2026-12-04T02:40:18.764797+00:00",
   "departure": "KNDZ",
   "airports": {
+    "KBFM": {
+      "raw_metar": "SPECI KBFM 040217Z 12009KT 2SM BR OVC003 19/19 A3010 RMK AO2 T01890189",
+      "flight_category": "LIFR",
+      "visibility_sm": 2.0,
+      "visibility_display": "2 SM",
+      "ceiling_ft_agl": 300.0,
+      "ceiling_display": "300 ft AGL",
+      "wind_display": "120\u00b0 @ 9 kt",
+      "altimeter_display": "30.10 inHg",
+      "observation_time": 1796350620
+    },
     "KCEW": {
-      "raw_metar": "METAR KCEW 040153Z AUTO 11005G14KT 9SM OVC005 19/19 A3017 RMK AO2 SLP215 T01940189",
-      "flight_category": "IFR",
-      "visibility_sm": 9.0,
-      "visibility_display": "9 SM",
-      "ceiling_ft_agl": 500.0,
-      "ceiling_display": "500 ft AGL",
-      "wind_display": "110\u00b0 @ 5 kt G14",
+      "raw_metar": "SPECI KCEW 040223Z AUTO 11006KT 6SM BR OVC004 19/19 A3017 RMK AO2 T01940189",
+      "flight_category": "LIFR",
+      "visibility_sm": 6.0,
+      "visibility_display": "6 SM",
+      "ceiling_ft_agl": 400.0,
+      "ceiling_display": "400 ft AGL",
+      "wind_display": "110\u00b0 @ 6 kt",
       "altimeter_display": "30.17 inHg",
-      "observation_time": 1796349180
+      "observation_time": 1796350980
     },
     "KDHN": {
       "raw_metar": "SPECI KDHN 040207Z 08004KT 2SM FG OVC002 18/18 A3022 RMK AO1 T01830183",
@@ -25,15 +36,15 @@
       "observation_time": 1796350020
     },
     "KGPT": {
-      "raw_metar": "METAR KGPT 040153Z 11021G28KT 10SM BKN004 OVC009 21/21 A3001 RMK AO2 PK WND 11031/0058 LTG DSNT SW-N SLP162 T02110206",
+      "raw_metar": "SPECI KGPT 040229Z 12022G32KT 7SM VCTS OVC003 21/21 A3002 RMK AO2 PK WND 10033/0155 LTG DSNT ALQDS T02110206",
       "flight_category": "LIFR",
-      "visibility_sm": 10.0,
-      "visibility_display": "10+ SM",
-      "ceiling_ft_agl": 400.0,
-      "ceiling_display": "400 ft AGL",
-      "wind_display": "110\u00b0 @ 21 kt G28",
-      "altimeter_display": "30.01 inHg",
-      "observation_time": 1796349180
+      "visibility_sm": 7.0,
+      "visibility_display": "7 SM",
+      "ceiling_ft_agl": 300.0,
+      "ceiling_display": "300 ft AGL",
+      "wind_display": "120\u00b0 @ 22 kt G32",
+      "altimeter_display": "30.02 inHg",
+      "observation_time": 1796351340
     },
     "KHSA": {
       "raw_metar": "METAR KHSA 040150Z 13020KT 3SM TSRA OVC003 21/20 A3000",
@@ -58,15 +69,15 @@
       "observation_time": 1796349300
     },
     "KMAI": {
-      "raw_metar": "METAR KMAI 040153Z AUTO 05003KT 2 1/2SM BR FEW004 SCT016 OVC023 19/19 A3017 RMK AO1 SLP215 T01890189",
-      "flight_category": "IFR",
-      "visibility_sm": 2.5,
-      "visibility_display": "2.5 SM",
-      "ceiling_ft_agl": 2300.0,
-      "ceiling_display": "2,300 ft AGL",
-      "wind_display": "050\u00b0 @ 3 kt",
+      "raw_metar": "SPECI KMAI 040231Z AUTO 00000KT 3/4SM BR VV004 18/18 A3017 RMK AO1 T01830183",
+      "flight_category": "LIFR",
+      "visibility_sm": 0.75,
+      "visibility_display": "0.75 SM",
+      "ceiling_ft_agl": null,
+      "ceiling_display": "No BKN/OVC ceiling reported",
+      "wind_display": "Calm",
       "altimeter_display": "30.17 inHg",
-      "observation_time": 1796349180
+      "observation_time": 1796351460
     },
     "KMOB": {
       "raw_metar": "METAR KMOB 040156Z 11011KT 1/2SM BR OVC002 19/19 A3009 RMK AO2 SFC VIS 1 1/2 SLP187 T01940194",
@@ -132,17 +143,6 @@
       "ceiling_display": "5,500 ft AGL",
       "wind_display": "Calm",
       "altimeter_display": "30.18 inHg",
-      "observation_time": 1796349180
-    },
-    "KBFM": {
-      "raw_metar": "METAR KBFM 040153Z 12009KT 3SM BR OVC002 19/19 A3010 RMK AO2 SLP193 T01890189",
-      "flight_category": "LIFR",
-      "visibility_sm": 3.0,
-      "visibility_display": "3 SM",
-      "ceiling_ft_agl": 200.0,
-      "ceiling_display": "200 ft AGL",
-      "wind_display": "120\u00b0 @ 9 kt",
-      "altimeter_display": "30.10 inHg",
       "observation_time": 1796349180
     }
   },
