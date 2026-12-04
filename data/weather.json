@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T14:10:14.758667+00:00",
+  "generated_at": "2026-12-04T14:40:16.505425+00:00",
   "departure": "KNDZ",
   "airports": {
     "KBFM": {
@@ -57,6 +57,17 @@
       "altimeter_display": "30.06 inHg",
       "observation_time": 1796388600
     },
+    "KJKA": {
+      "raw_metar": "METAR KJKA 041356Z 18005KT 7SM VCTS RA BKN009 BKN015 OVC042 24/23 A3012 RMK LTG DSNT ALQDS",
+      "flight_category": "IFR",
+      "visibility_sm": 7.0,
+      "visibility_display": "7 SM",
+      "ceiling_ft_agl": 900.0,
+      "ceiling_display": "900 ft AGL",
+      "wind_display": "180\u00b0 @ 5 kt",
+      "altimeter_display": "30.12 inHg",
+      "observation_time": 1796392560
+    },
     "KMAI": {
       "raw_metar": "METAR KMAI 041353Z AUTO 16005KT 10SM OVC005 22/22 A3018 RMK AO1 SLP219 T02220217",
       "flight_category": "IFR",
@@ -69,15 +80,15 @@
       "observation_time": 1796392380
     },
     "KMOB": {
-      "raw_metar": "METAR KMOB 041356Z 10005KT 8SM OVC010 21/21 A3013 RMK AO2 RAE02 SLP200 P0000 T02110206",
-      "flight_category": "MVFR",
-      "visibility_sm": 8.0,
-      "visibility_display": "8 SM",
-      "ceiling_ft_agl": 1000.0,
-      "ceiling_display": "1,000 ft AGL",
-      "wind_display": "100\u00b0 @ 5 kt",
+      "raw_metar": "SPECI KMOB 041415Z 11006KT 7SM OVC008 21/21 A3013 RMK AO2 T02110206",
+      "flight_category": "IFR",
+      "visibility_sm": 7.0,
+      "visibility_display": "7 SM",
+      "ceiling_ft_agl": 800.0,
+      "ceiling_display": "800 ft AGL",
+      "wind_display": "110\u00b0 @ 6 kt",
       "altimeter_display": "30.13 inHg",
-      "observation_time": 1796392560
+      "observation_time": 1796393700
     },
     "KNDZ": {
       "raw_metar": "METAR KNDZ 041356Z 12004KT 10SM OVC007 22/21 A3016 RMK AO2 SLP197 OCNL LTGICCG DSNT SW AND N CB DSNT SW AND N T2 SET T02170206 $",
@@ -91,26 +102,26 @@
       "observation_time": 1796392560
     },
     "KNPA": {
-      "raw_metar": "METAR KNPA 041356Z 13009KT 6SM TS BR BKN007CB BKN013 OVC034 23/22 A3013 RMK AO2 RAB23E55 SLP203 OCNL LTGICCG OHD-NW TS OHD-NW MOV NE CB DSNT W T1 SET P0000 T02330222 $",
-      "flight_category": "IFR",
-      "visibility_sm": 6.0,
-      "visibility_display": "6 SM",
-      "ceiling_ft_agl": 700.0,
-      "ceiling_display": "700 ft AGL",
-      "wind_display": "130\u00b0 @ 9 kt",
+      "raw_metar": "SPECI KNPA 041420Z 14013KT 4SM -RA BR SCT007 BKN014 OVC032 23/22 A3013 RMK AO2 RAB14 TSE18 CB DSNT N T1 SET P0001 T02330222 $ ",
+      "flight_category": "MVFR",
+      "visibility_sm": 4.0,
+      "visibility_display": "4 SM",
+      "ceiling_ft_agl": 1400.0,
+      "ceiling_display": "1,400 ft AGL",
+      "wind_display": "140\u00b0 @ 13 kt",
       "altimeter_display": "30.13 inHg",
-      "observation_time": 1796392560
+      "observation_time": 1796394000
     },
     "KPNS": {
-      "raw_metar": "METAR KPNS 041353Z AUTO 13008KT 8SM TS OVC006 22/21 A3014 RMK AO2 LTG DSNT W-N TSB49 SLP207 T02170206",
+      "raw_metar": "SPECI KPNS 041416Z COR 13010KT 8SM VCTS OVC006 22/21 A3013 RMK AO2 LTG DSNT W AND NW TSE04 T02170211",
       "flight_category": "IFR",
       "visibility_sm": 8.0,
       "visibility_display": "8 SM",
       "ceiling_ft_agl": 600.0,
       "ceiling_display": "600 ft AGL",
-      "wind_display": "130\u00b0 @ 8 kt",
-      "altimeter_display": "30.14 inHg",
-      "observation_time": 1796392380
+      "wind_display": "130\u00b0 @ 10 kt",
+      "altimeter_display": "30.13 inHg",
+      "observation_time": 1796393760
     },
     "KPQL": {
       "raw_metar": "METAR KPQL 041353Z 10003KT 10SM OVC006 22/22 A3011 RMK AO2 SLP197 T02220217",
@@ -133,17 +144,6 @@
       "wind_display": "120\u00b0 @ 5 kt",
       "altimeter_display": "30.20 inHg",
       "observation_time": 1796392380
-    },
-    "KJKA": {
-      "raw_metar": "METAR KJKA 041356Z 18005KT 7SM VCTS RA BKN009 BKN015 OVC042 24/23 A3012 RMK LTG DSNT ALQDS",
-      "flight_category": "IFR",
-      "visibility_sm": 7.0,
-      "visibility_display": "7 SM",
-      "ceiling_ft_agl": 900.0,
-      "ceiling_display": "900 ft AGL",
-      "wind_display": "180\u00b0 @ 5 kt",
-      "altimeter_display": "30.12 inHg",
-      "observation_time": 1796392560
     }
   },
   "tafs": {
