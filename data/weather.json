@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T09:10:14.038359+00:00",
+  "generated_at": "2026-12-05T09:40:21.873368+00:00",
   "departure": "KNDZ",
   "airports": {
     "KBFM": {
@@ -58,7 +58,7 @@
       "observation_time": 1796438820
     },
     "KJKA": {
-      "raw_metar": "METAR KJKA 050855Z AUTO 00000KT M1/4SM FG OVC001 23/23 A3010 RMK AO2",
+      "raw_metar": "METAR KJKA 050915Z AUTO 00000KT M1/4SM FG OVC001 22/22 A3010 RMK AO2",
       "flight_category": "LIFR",
       "visibility_sm": 0.25,
       "visibility_display": "0.25 SM",
@@ -66,40 +66,51 @@
       "ceiling_display": "100 ft AGL",
       "wind_display": "Calm",
       "altimeter_display": "30.10 inHg",
-      "observation_time": 1796460900
+      "observation_time": 1796462100
     },
     "KMAI": {
-      "raw_metar": "METAR KMAI 050853Z AUTO 20004KT 10SM OVC004 22/21 A3012 RMK AO1 SLP199 T02170211 55006",
+      "raw_metar": "SPECI KMAI 050923Z AUTO 24003KT 1 3/4SM BR OVC003 21/21 A3013 RMK AO1 T02110211",
       "flight_category": "LIFR",
-      "visibility_sm": 10.0,
-      "visibility_display": "10+ SM",
-      "ceiling_ft_agl": 400.0,
-      "ceiling_display": "400 ft AGL",
-      "wind_display": "200\u00b0 @ 4 kt",
-      "altimeter_display": "30.12 inHg",
-      "observation_time": 1796460780
+      "visibility_sm": 1.75,
+      "visibility_display": "1.75 SM",
+      "ceiling_ft_agl": 300.0,
+      "ceiling_display": "300 ft AGL",
+      "wind_display": "240\u00b0 @ 3 kt",
+      "altimeter_display": "30.13 inHg",
+      "observation_time": 1796462580
     },
     "KMOB": {
-      "raw_metar": "METAR KMOB 050856Z AUTO 20003KT 1SM BR OVC002 22/22 A3012 RMK AO2 SLP195 T02220217 56006",
+      "raw_metar": "SPECI KMOB 050935Z AUTO 20005KT 2SM BR OVC003 22/22 A3012 RMK AO2 T02220217",
       "flight_category": "LIFR",
-      "visibility_sm": 1.0,
-      "visibility_display": "1 SM",
-      "ceiling_ft_agl": 200.0,
-      "ceiling_display": "200 ft AGL",
-      "wind_display": "200\u00b0 @ 3 kt",
+      "visibility_sm": 2.0,
+      "visibility_display": "2 SM",
+      "ceiling_ft_agl": 300.0,
+      "ceiling_display": "300 ft AGL",
+      "wind_display": "200\u00b0 @ 5 kt",
       "altimeter_display": "30.12 inHg",
-      "observation_time": 1796460960
+      "observation_time": 1796463300
     },
-    "KNPA": {
-      "raw_metar": "METAR KNPA 050856Z AUTO 00000KT 3/4SM BR VV002 21/21 A3011 RMK AO2 SLP196 T02060206 56007 $",
+    "KNDZ": {
+      "raw_metar": "METAR KNDZ 050856Z AUTO 00000KT 1/4SM FG VV002 21/21 A3011 RMK AO2 SLP182 T02060206 56008 $",
       "flight_category": "LIFR",
-      "visibility_sm": 0.75,
-      "visibility_display": "0.75 SM",
+      "visibility_sm": 0.25,
+      "visibility_display": "0.25 SM",
       "ceiling_ft_agl": null,
       "ceiling_display": "No BKN/OVC ceiling reported",
       "wind_display": "Calm",
       "altimeter_display": "30.11 inHg",
       "observation_time": 1796460960
+    },
+    "KNPA": {
+      "raw_metar": "SPECI KNPA 050914Z AUTO 31003KT 1 1/4SM BR OVC002 22/22 A3010 RMK AO2 T02170217 $ ",
+      "flight_category": "LIFR",
+      "visibility_sm": 1.25,
+      "visibility_display": "1.25 SM",
+      "ceiling_ft_agl": 200.0,
+      "ceiling_display": "200 ft AGL",
+      "wind_display": "310\u00b0 @ 3 kt",
+      "altimeter_display": "30.10 inHg",
+      "observation_time": 1796462040
     },
     "KPNS": {
       "raw_metar": "METAR KPNS 050853Z 00000KT 1/4SM FG VV002 22/22 A3011 RMK AO2 SLP196 T02170217 56009 RVRNO",
@@ -133,17 +144,6 @@
       "wind_display": "130\u00b0 @ 3 kt",
       "altimeter_display": "30.12 inHg",
       "observation_time": 1796460780
-    },
-    "KNDZ": {
-      "raw_metar": "METAR KNDZ 050856Z AUTO 00000KT 1/4SM FG VV002 21/21 A3011 RMK AO2 SLP182 T02060206 56008 $",
-      "flight_category": "LIFR",
-      "visibility_sm": 0.25,
-      "visibility_display": "0.25 SM",
-      "ceiling_ft_agl": null,
-      "ceiling_display": "No BKN/OVC ceiling reported",
-      "wind_display": "Calm",
-      "altimeter_display": "30.11 inHg",
-      "observation_time": 1796460960
     }
   },
   "tafs": {
