@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T21:10:24.612060+00:00",
+  "generated_at": "2026-12-07T21:40:21.264774+00:00",
   "departure": "KNDZ",
   "airports": {
     "KBFM": {
@@ -33,6 +33,17 @@
       "ceiling_display": "No BKN/OVC ceiling reported",
       "wind_display": "330\u00b0 @ 8 kt",
       "altimeter_display": "30.03 inHg",
+      "observation_time": 1796676780
+    },
+    "KGPT": {
+      "raw_metar": "METAR KGPT 072053Z 32011KT 10SM BKN033 18/11 A3010 RMK AO2 SLP190 T01830111 55000",
+      "flight_category": "VFR",
+      "visibility_sm": 10.0,
+      "visibility_display": "10+ SM",
+      "ceiling_ft_agl": 3300.0,
+      "ceiling_display": "3,300 ft AGL",
+      "wind_display": "320\u00b0 @ 11 kt",
+      "altimeter_display": "30.10 inHg",
       "observation_time": 1796676780
     },
     "KHSA": {
@@ -124,26 +135,15 @@
       "observation_time": 1796676780
     },
     "KTLH": {
-      "raw_metar": "METAR KTLH 072053Z 35003KT 10SM BKN009 OVC019 19/18 A2999 RMK AO2 RAE26 SLP154 P0000 60002 T01940183 55002",
-      "flight_category": "IFR",
+      "raw_metar": "SPECI KTLH 072118Z 34004KT 10SM FEW009 BKN020 OVC029 19/18 A3000 RMK AO2 T01940183",
+      "flight_category": "MVFR",
       "visibility_sm": 10.0,
       "visibility_display": "10+ SM",
-      "ceiling_ft_agl": 900.0,
-      "ceiling_display": "900 ft AGL",
-      "wind_display": "350\u00b0 @ 3 kt",
-      "altimeter_display": "29.99 inHg",
-      "observation_time": 1796676780
-    },
-    "KGPT": {
-      "raw_metar": "METAR KGPT 072053Z 32011KT 10SM BKN033 18/11 A3010 RMK AO2 SLP190 T01830111 55000",
-      "flight_category": "VFR",
-      "visibility_sm": 10.0,
-      "visibility_display": "10+ SM",
-      "ceiling_ft_agl": 3300.0,
-      "ceiling_display": "3,300 ft AGL",
-      "wind_display": "320\u00b0 @ 11 kt",
-      "altimeter_display": "30.10 inHg",
-      "observation_time": 1796676780
+      "ceiling_ft_agl": 2000.0,
+      "ceiling_display": "2,000 ft AGL",
+      "wind_display": "340\u00b0 @ 4 kt",
+      "altimeter_display": "30.00 inHg",
+      "observation_time": 1796678280
     }
   },
   "tafs": {
