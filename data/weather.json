@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T16:40:15.761648+00:00",
+  "generated_at": "2026-12-07T17:10:25.445069+00:00",
   "departure": "KNDZ",
   "airports": {
     "KCEW": {
@@ -159,30 +159,30 @@
     "matches": [],
     "active_sigmets": [
       {
-        "label": "WSUS31 KKCI 071555\nMKCE WST 071555\nCONVECTIVE SIGMET 48E\nVALID UNTIL 1655Z\nRI DE NJ NY MD NC VA CSTL WTRS\nFROM 150SSE HTO-250S ACK-170ESE ILM-130SSE ECG-150SSE HTO\nAREA TS MOV FROM 25030KT. TOPS TO FL400.",
+        "label": "WSUS31 KKCI 071655\nMKCE WST 071655\nCONVECTIVE SIGMET 49E\nVALID UNTIL 1755Z\nMD NC VA CSTL WTRS\nFROM 150SE SIE-260SE SIE-180ESE ILM-110E ILM-150SE SIE\nAREA TS MOV FROM 25030KT. TOPS TO FL400.",
         "geometry": {
           "type": "Polygon",
           "coordinates": [
             [
               [
-                -71.072,
-                38.616
+                -72.581,
+                37.314
               ],
               [
-                -70.03,
-                37.121
+                -71.021,
+                35.979
               ],
               [
-                -74.758,
-                33.205
+                -74.578,
+                33.136
               ],
               [
-                -75.158,
-                34.255
+                -75.654,
+                34.33
               ],
               [
-                -71.072,
-                38.616
+                -72.581,
+                37.314
               ]
             ]
           ]
@@ -192,9 +192,9 @@
           "airSigmetType": "SIGMET",
           "alphaChar": "E",
           "hazard": "CONVECTIVE",
-          "seriesId": "48E",
-          "validTimeFrom": "2026-12-07T15:55:00.000Z",
-          "validTimeTo": "2026-12-07T16:55:00.000Z",
+          "seriesId": "49E",
+          "validTimeFrom": "2026-12-07T16:55:00.000Z",
+          "validTimeTo": "2026-12-07T17:55:00.000Z",
           "severity": 5,
           "altitudeHi1": 40000,
           "altitudeHi2": 40000,
@@ -202,7 +202,54 @@
           "altitudeLow2": null,
           "movementDir": 250,
           "movementSpd": 30,
-          "rawAirSigmet": "WSUS31 KKCI 071555\nMKCE WST 071555\nCONVECTIVE SIGMET 48E\nVALID UNTIL 1655Z\nRI DE NJ NY MD NC VA CSTL WTRS\nFROM 150SSE HTO-250S ACK-170ESE ILM-130SSE ECG-150SSE HTO\nAREA TS MOV FROM 25030KT. TOPS TO FL400."
+          "rawAirSigmet": "WSUS31 KKCI 071655\nMKCE WST 071655\nCONVECTIVE SIGMET 49E\nVALID UNTIL 1755Z\nMD NC VA CSTL WTRS\nFROM 150SE SIE-260SE SIE-180ESE ILM-110E ILM-150SE SIE\nAREA TS MOV FROM 25030KT. TOPS TO FL400."
+        }
+      },
+      {
+        "label": "WSUS31 KKCI 071655\nMKCE WST 071655\nCONVECTIVE SIGMET 50E\nVALID UNTIL 1755Z\nFL GA AND FL CSTL WTRS\nFROM 40N AMG-30E AMG-70SW CTY-120SSE CEW-40N AMG\nDVLPG AREA TS MOV FROM 25040KT. TOPS TO FL410.",
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                -82.51,
+                32.205
+              ],
+              [
+                -81.924,
+                31.539
+              ],
+              [
+                -83.989,
+                28.773
+              ],
+              [
+                -85.788,
+                28.989
+              ],
+              [
+                -82.51,
+                32.205
+              ]
+            ]
+          ]
+        },
+        "properties": {
+          "icaoId": "KKCI",
+          "airSigmetType": "SIGMET",
+          "alphaChar": "E",
+          "hazard": "CONVECTIVE",
+          "seriesId": "50E",
+          "validTimeFrom": "2026-12-07T16:55:00.000Z",
+          "validTimeTo": "2026-12-07T17:55:00.000Z",
+          "severity": 5,
+          "altitudeHi1": 41000,
+          "altitudeHi2": 41000,
+          "altitudeLow1": null,
+          "altitudeLow2": null,
+          "movementDir": 250,
+          "movementSpd": 40,
+          "rawAirSigmet": "WSUS31 KKCI 071655\nMKCE WST 071655\nCONVECTIVE SIGMET 50E\nVALID UNTIL 1755Z\nFL GA AND FL CSTL WTRS\nFROM 40N AMG-30E AMG-70SW CTY-120SSE CEW-40N AMG\nDVLPG AREA TS MOV FROM 25040KT. TOPS TO FL410."
         }
       }
     ]
