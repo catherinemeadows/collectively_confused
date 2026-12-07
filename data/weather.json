@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T15:10:37.073412+00:00",
+  "generated_at": "2026-12-07T15:40:14.115265+00:00",
   "departure": "KNDZ",
   "airports": {
     "KBFM": {
@@ -123,17 +123,6 @@
       "altimeter_display": "30.06 inHg",
       "observation_time": 1796655180
     },
-    "KTLH": {
-      "raw_metar": "METAR KTLH 071453Z 24004KT 10SM BKN010 OVC047 22/22 A3001 RMK AO2 RAB1356E26 SLP162 P0008 60050 T02220217 53021",
-      "flight_category": "MVFR",
-      "visibility_sm": 10.0,
-      "visibility_display": "10+ SM",
-      "ceiling_ft_agl": 1000.0,
-      "ceiling_display": "1,000 ft AGL",
-      "wind_display": "240\u00b0 @ 4 kt",
-      "altimeter_display": "30.01 inHg",
-      "observation_time": 1796655180
-    },
     "KPQL": {
       "raw_metar": "METAR KPQL 071453Z 36012G22KT 10SM CLR 16/11 A3009 RMK AO2 SLP191 T01610111 51024",
       "flight_category": "VFR",
@@ -144,11 +133,22 @@
       "wind_display": "360\u00b0 @ 12 kt G22",
       "altimeter_display": "30.09 inHg",
       "observation_time": 1796655180
+    },
+    "KTLH": {
+      "raw_metar": "METAR KTLH 071453Z 24004KT 10SM BKN010 OVC047 22/22 A3001 RMK AO2 RAB1356E26 SLP162 P0008 60050 T02220217 53021",
+      "flight_category": "MVFR",
+      "visibility_sm": 10.0,
+      "visibility_display": "10+ SM",
+      "ceiling_ft_agl": 1000.0,
+      "ceiling_display": "1,000 ft AGL",
+      "wind_display": "240\u00b0 @ 4 kt",
+      "altimeter_display": "30.01 inHg",
+      "observation_time": 1796655180
     }
   },
   "tafs": {
     "KNSE": {
-      "raw_taf": "TAF KNSE 061400Z 0615/0715 VRB06KT 4800 BR SCT010 SCT020 BKN035 QNH2999INS TEMPO 0617/0623 VRB15G35KT 3200 TSRA OVC010CB TEMPO 0702/0708 09010G20KT 4800 SHRA AUTOMATED SENSOR METWATCH 0615 TIL 0712 TX25/0617Z TN21/0605Z FN00296"
+      "raw_taf": "TAF KNSE 071500Z 0715/0815 34010KT 9999 FEW040 SCT090 SCT120 BKN250 QNH3004INS TEMPO 0715/0717 35012G20KT BKN090 BKN120 BKN250 FM071700 34008KT 9999 FEW090 SCT250 QNH2999INS TEMPO 0717/0722 35010G18KT FM072300 35008KT 9999 SCT025 QNH3005INS TEMPO 0800/0805 33012G20KT BKN020 FM080800 36006KT 9999 SCT020 QNH3013INS TX21/0719Z TN07/0812Z FN20071"
     },
     "KNDZ": {
       "raw_taf": "TAF unavailable"
