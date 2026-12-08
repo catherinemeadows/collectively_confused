@@ -1,7 +1,18 @@
 {
-  "generated_at": "2026-12-08T10:10:15.741229+00:00",
+  "generated_at": "2026-12-08T10:40:15.797612+00:00",
   "departure": "KNDZ",
   "airports": {
+    "KBFM": {
+      "raw_metar": "METAR KBFM 080953Z 33006KT 10SM CLR 07/06 A3019 RMK AO2 SLP222 T00720061",
+      "flight_category": "VFR",
+      "visibility_sm": 10.0,
+      "visibility_display": "10+ SM",
+      "ceiling_ft_agl": null,
+      "ceiling_display": "No BKN/OVC ceiling reported",
+      "wind_display": "330\u00b0 @ 6 kt",
+      "altimeter_display": "30.19 inHg",
+      "observation_time": 1796723580
+    },
     "KCEW": {
       "raw_metar": "METAR KCEW 080953Z AUTO 01003KT 10SM CLR 08/07 A3017 RMK AO2 SLP215 T00830072",
       "flight_category": "VFR",
@@ -47,15 +58,15 @@
       "observation_time": 1796694600
     },
     "KJKA": {
-      "raw_metar": "METAR KJKA 080955Z AUTO 01003KT 10SM CLR 10/08 A3016 RMK AO2",
+      "raw_metar": "METAR KJKA 081015Z AUTO 36004KT 10SM CLR 10/08 A3016 RMK AO2",
       "flight_category": "VFR",
       "visibility_sm": 10.0,
       "visibility_display": "10+ SM",
       "ceiling_ft_agl": null,
       "ceiling_display": "No BKN/OVC ceiling reported",
-      "wind_display": "010\u00b0 @ 3 kt",
+      "wind_display": "360\u00b0 @ 4 kt",
       "altimeter_display": "30.16 inHg",
-      "observation_time": 1796723700
+      "observation_time": 1796724900
     },
     "KMAI": {
       "raw_metar": "METAR KMAI 080953Z AUTO 34003KT 10SM CLR 09/08 A3014 RMK AO1 SLP203 T00890078",
@@ -133,22 +144,11 @@
       "wind_display": "Calm",
       "altimeter_display": "30.12 inHg",
       "observation_time": 1796723580
-    },
-    "KBFM": {
-      "raw_metar": "METAR KBFM 080953Z 33006KT 10SM CLR 07/06 A3019 RMK AO2 SLP222 T00720061",
-      "flight_category": "VFR",
-      "visibility_sm": 10.0,
-      "visibility_display": "10+ SM",
-      "ceiling_ft_agl": null,
-      "ceiling_display": "No BKN/OVC ceiling reported",
-      "wind_display": "330\u00b0 @ 6 kt",
-      "altimeter_display": "30.19 inHg",
-      "observation_time": 1796723580
     }
   },
   "tafs": {
     "KNSE": {
-      "raw_taf": "TAF KNSE 072200Z 0723/0823 34008KT 9999 SCT020 SCT120 QNH3005INS TEMPO 0801/0803 34008G16KT BKN020 FM080800 36006KT 9999 SCT015 QNH3012INS TEMPO 0812/0815 SCT010 FM081600 VRB05KT 9999 FEW020 QNH3016INS FM081800 VRB05KT 9999 FEW035 SCT250 QNH3014INS AUTOMATED SENSOR METWATCH 0805 TIL 0812 TX19/0820Z TN07/0811Z FN20095"
+      "raw_taf": "TAF AMD KNSE 0810/0907 34008KT 9999 SCT020 SCT120 QNH3005INS TEMPO 0812/0815 SCT010 FM081600 VRB05KT 9999 FEW020 QNH3016INS FM081800 VRB05KT 9999 FEW035 SCT250 QNH3014INS AUTOMATED SENSOR METWATCH 0810 TIL 0812 TX19/0820Z TN12/0810Z AMD 1030 FN00290"
     },
     "KNDZ": {
       "raw_taf": "TAF unavailable"
