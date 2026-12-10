@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T12:10:18.830143+00:00",
+  "generated_at": "2026-12-10T12:40:17.742318+00:00",
   "departure": "KNDZ",
   "airports": {
     "KBFM": {
@@ -58,15 +58,15 @@
       "observation_time": 1796871000
     },
     "KJKA": {
-      "raw_metar": "METAR KJKA 101155Z AUTO VRB06KT 10SM CLR 09/09 A3007 RMK AO2",
+      "raw_metar": "METAR KJKA 101215Z AUTO 32005KT 10SM CLR 09/09 A3006 RMK AO2",
       "flight_category": "VFR",
       "visibility_sm": 10.0,
       "visibility_display": "10+ SM",
       "ceiling_ft_agl": null,
       "ceiling_display": "No BKN/OVC ceiling reported",
-      "wind_display": "VRB @ 6 kt",
-      "altimeter_display": "30.07 inHg",
-      "observation_time": 1796903700
+      "wind_display": "320\u00b0 @ 5 kt",
+      "altimeter_display": "30.06 inHg",
+      "observation_time": 1796904900
     },
     "KMAI": {
       "raw_metar": "METAR KMAI 101153Z AUTO 33005KT 5SM BR OVC005 12/12 A3000 RMK AO1 CIG 004V009 SLP157 60001 70093 T01220117 10122 20122 53007",
@@ -90,6 +90,17 @@
       "altimeter_display": "30.08 inHg",
       "observation_time": 1796903760
     },
+    "KNDZ": {
+      "raw_metar": "METAR KNDZ 101156Z 33007KT 8SM BKN005 09/09 A3005 RMK AO2 SLP162 70081 T00940089 10117 20089 53006 $",
+      "flight_category": "IFR",
+      "visibility_sm": 8.0,
+      "visibility_display": "8 SM",
+      "ceiling_ft_agl": 500.0,
+      "ceiling_display": "500 ft AGL",
+      "wind_display": "330\u00b0 @ 7 kt",
+      "altimeter_display": "30.05 inHg",
+      "observation_time": 1796903760
+    },
     "KNPA": {
       "raw_metar": "METAR KNPA 101156Z 32005KT 10SM FEW008 BKN250 09/09 A3005 RMK AO2 SLP177 70119 T00940089 10122 20094 53009 $",
       "flight_category": "VFR",
@@ -102,26 +113,15 @@
       "observation_time": 1796903760
     },
     "KPNS": {
-      "raw_metar": "METAR KPNS 101153Z 33007KT 10SM CLR 09/08 A3004 RMK AO2 SLP176 70149 T00890083 10117 20089 53006",
+      "raw_metar": "SPECI KPNS 101208Z 32006KT 10SM SCT007 09/08 A3005 RMK AO2 T00890083",
       "flight_category": "VFR",
       "visibility_sm": 10.0,
       "visibility_display": "10+ SM",
       "ceiling_ft_agl": null,
       "ceiling_display": "No BKN/OVC ceiling reported",
-      "wind_display": "330\u00b0 @ 7 kt",
-      "altimeter_display": "30.04 inHg",
-      "observation_time": 1796903580
-    },
-    "KPQL": {
-      "raw_metar": "METAR KPQL 101153Z AUTO 00000KT 10SM CLR 07/07 A3008 RMK AO2 SLP189 70113 T00720072 10111 20072 53005",
-      "flight_category": "VFR",
-      "visibility_sm": 10.0,
-      "visibility_display": "10+ SM",
-      "ceiling_ft_agl": null,
-      "ceiling_display": "No BKN/OVC ceiling reported",
-      "wind_display": "Calm",
-      "altimeter_display": "30.08 inHg",
-      "observation_time": 1796903580
+      "wind_display": "320\u00b0 @ 6 kt",
+      "altimeter_display": "30.05 inHg",
+      "observation_time": 1796904480
     },
     "KTLH": {
       "raw_metar": "METAR KTLH 101153Z 31006KT 6SM BR OVC005 13/13 A2997 RMK AO2 SLP147 60004 70154 T01330128 10144 20133 53009",
@@ -134,16 +134,16 @@
       "altimeter_display": "29.97 inHg",
       "observation_time": 1796903580
     },
-    "KNDZ": {
-      "raw_metar": "METAR KNDZ 101156Z 33007KT 8SM BKN005 09/09 A3005 RMK AO2 SLP162 70081 T00940089 10117 20089 53006 $",
-      "flight_category": "IFR",
-      "visibility_sm": 8.0,
-      "visibility_display": "8 SM",
-      "ceiling_ft_agl": 500.0,
-      "ceiling_display": "500 ft AGL",
-      "wind_display": "330\u00b0 @ 7 kt",
-      "altimeter_display": "30.05 inHg",
-      "observation_time": 1796903760
+    "KPQL": {
+      "raw_metar": "METAR KPQL 101153Z AUTO 00000KT 10SM CLR 07/07 A3008 RMK AO2 SLP189 70113 T00720072 10111 20072 53005",
+      "flight_category": "VFR",
+      "visibility_sm": 10.0,
+      "visibility_display": "10+ SM",
+      "ceiling_ft_agl": null,
+      "ceiling_display": "No BKN/OVC ceiling reported",
+      "wind_display": "Calm",
+      "altimeter_display": "30.08 inHg",
+      "observation_time": 1796903580
     }
   },
   "tafs": {
