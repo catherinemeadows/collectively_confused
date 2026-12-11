@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T08:10:16.290078+00:00",
+  "generated_at": "2026-12-11T08:40:18.321780+00:00",
   "departure": "KNDZ",
   "airports": {
     "KBFM": {
@@ -46,16 +46,38 @@
       "altimeter_display": "30.21 inHg",
       "observation_time": 1796975580
     },
-    "KJKA": {
-      "raw_metar": "METAR KJKA 110755Z AUTO 28005KT 10SM CLR 08/07 A3019 RMK AO2",
+    "KHSA": {
+      "raw_metar": "METAR KHSA 110250Z 00000KT 10SM CLR 11/02 A3019",
       "flight_category": "VFR",
       "visibility_sm": 10.0,
       "visibility_display": "10+ SM",
       "ceiling_ft_agl": null,
       "ceiling_display": "No BKN/OVC ceiling reported",
-      "wind_display": "280\u00b0 @ 5 kt",
+      "wind_display": "Calm",
       "altimeter_display": "30.19 inHg",
-      "observation_time": 1796975700
+      "observation_time": 1796957400
+    },
+    "KJKA": {
+      "raw_metar": "METAR KJKA 110835Z AUTO 29004KT 10SM CLR 10/06 A3019 RMK AO2",
+      "flight_category": "VFR",
+      "visibility_sm": 10.0,
+      "visibility_display": "10+ SM",
+      "ceiling_ft_agl": null,
+      "ceiling_display": "No BKN/OVC ceiling reported",
+      "wind_display": "290\u00b0 @ 4 kt",
+      "altimeter_display": "30.19 inHg",
+      "observation_time": 1796978100
+    },
+    "KMAI": {
+      "raw_metar": "METAR KMAI 110753Z AUTO 27005KT 10SM CLR 07/04 A3012 RMK AO1 SLP198 T00720039",
+      "flight_category": "VFR",
+      "visibility_sm": 10.0,
+      "visibility_display": "10+ SM",
+      "ceiling_ft_agl": null,
+      "ceiling_display": "No BKN/OVC ceiling reported",
+      "wind_display": "270\u00b0 @ 5 kt",
+      "altimeter_display": "30.12 inHg",
+      "observation_time": 1796975580
     },
     "KMOB": {
       "raw_metar": "METAR KMOB 110756Z AUTO 26004KT 10SM CLR 06/03 A3020 RMK AO2 SLP224 T00610033",
@@ -122,28 +144,6 @@
       "wind_display": "280\u00b0 @ 9 kt",
       "altimeter_display": "30.11 inHg",
       "observation_time": 1796975580
-    },
-    "KMAI": {
-      "raw_metar": "METAR KMAI 110753Z AUTO 27005KT 10SM CLR 07/04 A3012 RMK AO1 SLP198 T00720039",
-      "flight_category": "VFR",
-      "visibility_sm": 10.0,
-      "visibility_display": "10+ SM",
-      "ceiling_ft_agl": null,
-      "ceiling_display": "No BKN/OVC ceiling reported",
-      "wind_display": "270\u00b0 @ 5 kt",
-      "altimeter_display": "30.12 inHg",
-      "observation_time": 1796975580
-    },
-    "KHSA": {
-      "raw_metar": "METAR KHSA 110250Z 00000KT 10SM CLR 11/02 A3019",
-      "flight_category": "VFR",
-      "visibility_sm": 10.0,
-      "visibility_display": "10+ SM",
-      "ceiling_ft_agl": null,
-      "ceiling_display": "No BKN/OVC ceiling reported",
-      "wind_display": "Calm",
-      "altimeter_display": "30.19 inHg",
-      "observation_time": 1796957400
     }
   },
   "tafs": {
