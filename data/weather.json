@@ -1,7 +1,18 @@
 {
-  "generated_at": "2026-12-11T18:10:18.434601+00:00",
+  "generated_at": "2026-12-11T18:40:23.156114+00:00",
   "departure": "KNDZ",
   "airports": {
+    "KBFM": {
+      "raw_metar": "METAR KBFM 111753Z 07005KT 10SM CLR 14/01 A3027 RMK AO2 SLP251 T01390011 10139 20039 58010",
+      "flight_category": "VFR",
+      "visibility_sm": 10.0,
+      "visibility_display": "10+ SM",
+      "ceiling_ft_agl": null,
+      "ceiling_display": "No BKN/OVC ceiling reported",
+      "wind_display": "070\u00b0 @ 5 kt",
+      "altimeter_display": "30.27 inHg",
+      "observation_time": 1797011580
+    },
     "KCEW": {
       "raw_metar": "METAR KCEW 111753Z AUTO 34008KT 10SM CLR 14/M01 A3026 RMK AO2 SLP246 T01391011 10139 20017 58010",
       "flight_category": "VFR",
@@ -90,6 +101,17 @@
       "altimeter_display": "30.23 inHg",
       "observation_time": 1797011760
     },
+    "KNPA": {
+      "raw_metar": "METAR KNPA 111756Z 01006KT 10SM CLR 15/M01 A3024 RMK AO2 SLP241 T01501011 10150 20067 58010 $",
+      "flight_category": "VFR",
+      "visibility_sm": 10.0,
+      "visibility_display": "10+ SM",
+      "ceiling_ft_agl": null,
+      "ceiling_display": "No BKN/OVC ceiling reported",
+      "wind_display": "010\u00b0 @ 6 kt",
+      "altimeter_display": "30.24 inHg",
+      "observation_time": 1797011760
+    },
     "KPNS": {
       "raw_metar": "METAR KPNS 111753Z 01006KT 10SM CLR 14/M02 A3023 RMK AO2 SLP240 T01441017 10144 20039 58012",
       "flight_category": "VFR",
@@ -122,28 +144,6 @@
       "wind_display": "330\u00b0 @ 10 kt",
       "altimeter_display": "30.21 inHg",
       "observation_time": 1797011580
-    },
-    "KBFM": {
-      "raw_metar": "METAR KBFM 111753Z 07005KT 10SM CLR 14/01 A3027 RMK AO2 SLP251 T01390011 10139 20039 58010",
-      "flight_category": "VFR",
-      "visibility_sm": 10.0,
-      "visibility_display": "10+ SM",
-      "ceiling_ft_agl": null,
-      "ceiling_display": "No BKN/OVC ceiling reported",
-      "wind_display": "070\u00b0 @ 5 kt",
-      "altimeter_display": "30.27 inHg",
-      "observation_time": 1797011580
-    },
-    "KNPA": {
-      "raw_metar": "METAR KNPA 111756Z 01006KT 10SM CLR 15/M01 A3024 RMK AO2 SLP241 T01501011 10150 20067 58010 $",
-      "flight_category": "VFR",
-      "visibility_sm": 10.0,
-      "visibility_display": "10+ SM",
-      "ceiling_ft_agl": null,
-      "ceiling_display": "No BKN/OVC ceiling reported",
-      "wind_display": "010\u00b0 @ 6 kt",
-      "altimeter_display": "30.24 inHg",
-      "observation_time": 1797011760
     }
   },
   "tafs": {
