@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T20:40:21.330740+00:00",
+  "generated_at": "2026-12-12T21:10:19.493906+00:00",
   "departure": "KNDZ",
   "airports": {
     "KBFM": {
@@ -159,30 +159,30 @@
     "matches": [],
     "active_sigmets": [
       {
-        "label": "WSUS32 KKCI 121955\nMKCC WST 121955\nCONVECTIVE SIGMET 29C\nVALID UNTIL 2055Z\nLA TX AND CSTL WTRS\nFROM 50NNW LCH-30S MCB-160S LCH-30SSW IAH-50NNW LCH\nAREA TS MOV FROM 24025KT. TOPS ABV FL450.",
+        "label": "WSUS32 KKCI 122055\nMKCC WST 122055\nCONVECTIVE SIGMET 30C\nVALID UNTIL 2155Z\nMS LA TX AND LA TX CSTL WTRS\nFROM 10E MCB-40NW LEV-50SE IAH-40SE LFK-10E MCB\nAREA SEV TS MOV FROM 25030KT. TOPS ABV FL450.\nHAIL TO 1 IN...WIND GUSTS TO 50KT POSS.",
         "geometry": {
           "type": "Polygon",
           "coordinates": [
             [
               [
-                -93.489,
-                30.905
+                -90.065,
+                31.3
               ],
               [
-                -90.26,
-                30.801
+                -90.641,
+                29.649
               ],
               [
-                -93.11,
-                27.478
+                -94.675,
+                29.37
               ],
               [
-                -95.565,
-                29.497
+                -94.173,
+                30.688
               ],
               [
-                -93.489,
-                30.905
+                -90.065,
+                31.3
               ]
             ]
           ]
@@ -192,17 +192,64 @@
           "airSigmetType": "SIGMET",
           "alphaChar": "C",
           "hazard": "CONVECTIVE",
-          "seriesId": "29C",
-          "validTimeFrom": "2026-12-12T19:55:00.000Z",
-          "validTimeTo": "2026-12-12T20:55:00.000Z",
+          "seriesId": "30C",
+          "validTimeFrom": "2026-12-12T20:55:00.000Z",
+          "validTimeTo": "2026-12-12T21:55:00.000Z",
           "severity": 5,
           "altitudeHi1": 45000,
           "altitudeHi2": 45000,
           "altitudeLow1": null,
           "altitudeLow2": null,
-          "movementDir": 240,
+          "movementDir": 250,
+          "movementSpd": 30,
+          "rawAirSigmet": "WSUS32 KKCI 122055\nMKCC WST 122055\nCONVECTIVE SIGMET 30C\nVALID UNTIL 2155Z\nMS LA TX AND LA TX CSTL WTRS\nFROM 10E MCB-40NW LEV-50SE IAH-40SE LFK-10E MCB\nAREA SEV TS MOV FROM 25030KT. TOPS ABV FL450.\nHAIL TO 1 IN...WIND GUSTS TO 50KT POSS."
+        }
+      },
+      {
+        "label": "WSUS32 KKCI 122055\nMKCC WST 122055\nCONVECTIVE SIGMET 31C\nVALID UNTIL 2155Z\nLA TX CSTL WTRS\nFROM 50SSE LCH-110WSW LEV-120SSW LCH-90SW LCH-50SSE LCH\nAREA TS MOV FROM 22025KT. TOPS ABV FL450.",
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                -92.737,
+                29.374
+              ],
+              [
+                -92.016,
+                28.451
+              ],
+              [
+                -93.959,
+                28.286
+              ],
+              [
+                -94.321,
+                29.076
+              ],
+              [
+                -92.737,
+                29.374
+              ]
+            ]
+          ]
+        },
+        "properties": {
+          "icaoId": "KKCI",
+          "airSigmetType": "SIGMET",
+          "alphaChar": "C",
+          "hazard": "CONVECTIVE",
+          "seriesId": "31C",
+          "validTimeFrom": "2026-12-12T20:55:00.000Z",
+          "validTimeTo": "2026-12-12T21:55:00.000Z",
+          "severity": 5,
+          "altitudeHi1": 45000,
+          "altitudeHi2": 45000,
+          "altitudeLow1": null,
+          "altitudeLow2": null,
+          "movementDir": 220,
           "movementSpd": 25,
-          "rawAirSigmet": "WSUS32 KKCI 121955\nMKCC WST 121955\nCONVECTIVE SIGMET 29C\nVALID UNTIL 2055Z\nLA TX AND CSTL WTRS\nFROM 50NNW LCH-30S MCB-160S LCH-30SSW IAH-50NNW LCH\nAREA TS MOV FROM 24025KT. TOPS ABV FL450."
+          "rawAirSigmet": "WSUS32 KKCI 122055\nMKCC WST 122055\nCONVECTIVE SIGMET 31C\nVALID UNTIL 2155Z\nLA TX CSTL WTRS\nFROM 50SSE LCH-110WSW LEV-120SSW LCH-90SW LCH-50SSE LCH\nAREA TS MOV FROM 22025KT. TOPS ABV FL450."
         }
       }
     ]
