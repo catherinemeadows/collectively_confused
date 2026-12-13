@@ -1,149 +1,149 @@
 {
-  "generated_at": "2026-12-13T18:40:24.470843+00:00",
+  "generated_at": "2026-12-13T19:10:16.464132+00:00",
   "departure": "KNDZ",
   "airports": {
     "KBFM": {
-      "raw_metar": "METAR KBFM 131753Z 14027G38KT 9SM -RA FEW075 OVC100 17/16 A2992 RMK AO2 PK WND 14038/1746 SLP130 P0003 60015 T01720156 10172 20161 58042",
+      "raw_metar": "METAR KBFM 131853Z 13029G44KT 10SM CLR 18/16 A2988 RMK AO2 PK WND 13050/1827 RAE28 SLP118 P0001 T01780156",
       "flight_category": "VFR",
-      "visibility_sm": 9.0,
-      "visibility_display": "9 SM",
-      "ceiling_ft_agl": 10000.0,
-      "ceiling_display": "10,000 ft AGL",
-      "wind_display": "140\u00b0 @ 27 kt G38",
-      "altimeter_display": "29.92 inHg",
-      "observation_time": 1797184380
+      "visibility_sm": 10.0,
+      "visibility_display": "10+ SM",
+      "ceiling_ft_agl": null,
+      "ceiling_display": "No BKN/OVC ceiling reported",
+      "wind_display": "130\u00b0 @ 29 kt G44",
+      "altimeter_display": "29.88 inHg",
+      "observation_time": 1797187980
     },
     "KCEW": {
-      "raw_metar": "METAR KCEW 131753Z AUTO VRB04KT 5SM -RA BR OVC100 16/14 A3009 RMK AO2 PRESFR SLP187 P0003 60013 T01560144 10161 20128 56020",
+      "raw_metar": "METAR KCEW 131853Z AUTO 12005G18KT 5SM -RA BR OVC100 16/15 A3005 RMK AO2 SLP173 P0003 T01560150",
       "flight_category": "MVFR",
       "visibility_sm": 5.0,
       "visibility_display": "5 SM",
       "ceiling_ft_agl": 10000.0,
       "ceiling_display": "10,000 ft AGL",
-      "wind_display": "VRB @ 4 kt",
-      "altimeter_display": "30.09 inHg",
-      "observation_time": 1797184380
+      "wind_display": "120\u00b0 @ 5 kt G18",
+      "altimeter_display": "30.05 inHg",
+      "observation_time": 1797187980
     },
     "KDHN": {
-      "raw_metar": "SPECI KDHN 131831Z 12003KT 10SM -RA BKN014 BKN060 OVC100 16/14 A3012 RMK AO1 RAE1757B18 P0000 T01560139",
+      "raw_metar": "SPECI KDHN 131902Z 15010KT 10SM -RA FEW014 SCT055 OVC110 16/14 A3010 RMK AO1 P0000 T01560144",
+      "flight_category": "VFR",
+      "visibility_sm": 10.0,
+      "visibility_display": "10+ SM",
+      "ceiling_ft_agl": 11000.0,
+      "ceiling_display": "11,000 ft AGL",
+      "wind_display": "150\u00b0 @ 10 kt",
+      "altimeter_display": "30.10 inHg",
+      "observation_time": 1797188520
+    },
+    "KGPT": {
+      "raw_metar": "METAR KGPT 131853Z 12016G22KT 10SM CLR 19/16 A2989 RMK AO2 PK WND 10032/1801 SLP120 T01890156",
+      "flight_category": "VFR",
+      "visibility_sm": 10.0,
+      "visibility_display": "10+ SM",
+      "ceiling_ft_agl": null,
+      "ceiling_display": "No BKN/OVC ceiling reported",
+      "wind_display": "120\u00b0 @ 16 kt G22",
+      "altimeter_display": "29.89 inHg",
+      "observation_time": 1797187980
+    },
+    "KJKA": {
+      "raw_metar": "METAR KJKA 131856Z 11022G27KT 10SM BKN060 19/17 A2994",
+      "flight_category": "VFR",
+      "visibility_sm": 10.0,
+      "visibility_display": "10+ SM",
+      "ceiling_ft_agl": 6000.0,
+      "ceiling_display": "6,000 ft AGL",
+      "wind_display": "110\u00b0 @ 22 kt G27",
+      "altimeter_display": "29.94 inHg",
+      "observation_time": 1797188160
+    },
+    "KMAI": {
+      "raw_metar": "METAR KMAI 131853Z AUTO 18011G19KT 10SM -RA OVC100 17/14 A3008 RMK AO1 SLP183 P0002 T01670144",
+      "flight_category": "VFR",
+      "visibility_sm": 10.0,
+      "visibility_display": "10+ SM",
+      "ceiling_ft_agl": 10000.0,
+      "ceiling_display": "10,000 ft AGL",
+      "wind_display": "180\u00b0 @ 11 kt G19",
+      "altimeter_display": "30.08 inHg",
+      "observation_time": 1797187980
+    },
+    "KMOB": {
+      "raw_metar": "METAR KMOB 131856Z 12017G25KT 10SM BKN016 BKN080 19/16 A2989 RMK AO2 PK WND 12030/1830 SLP120 T01890161",
       "flight_category": "MVFR",
       "visibility_sm": 10.0,
       "visibility_display": "10+ SM",
-      "ceiling_ft_agl": 1400.0,
-      "ceiling_display": "1,400 ft AGL",
-      "wind_display": "120\u00b0 @ 3 kt",
-      "altimeter_display": "30.12 inHg",
-      "observation_time": 1797186660
-    },
-    "KGPT": {
-      "raw_metar": "METAR KGPT 131753Z 12021G31KT 10SM CLR 19/16 A2991 RMK AO2 PK WND 12037/1710 SLP126 60025 T01890161 10189 20167 56037",
-      "flight_category": "VFR",
-      "visibility_sm": 10.0,
-      "visibility_display": "10+ SM",
-      "ceiling_ft_agl": null,
-      "ceiling_display": "No BKN/OVC ceiling reported",
-      "wind_display": "120\u00b0 @ 21 kt G31",
-      "altimeter_display": "29.91 inHg",
-      "observation_time": 1797184380
-    },
-    "KHSA": {
-      "raw_metar": "METAR KHSA 131750Z 13015G22KT 10SM SCT060 19/15 A2989",
-      "flight_category": "VFR",
-      "visibility_sm": 10.0,
-      "visibility_display": "10+ SM",
-      "ceiling_ft_agl": null,
-      "ceiling_display": "No BKN/OVC ceiling reported",
-      "wind_display": "130\u00b0 @ 15 kt G22",
+      "ceiling_ft_agl": 1600.0,
+      "ceiling_display": "1,600 ft AGL",
+      "wind_display": "120\u00b0 @ 17 kt G25",
       "altimeter_display": "29.89 inHg",
-      "observation_time": 1797184200
-    },
-    "KJKA": {
-      "raw_metar": "METAR KJKA 131755Z 12016G25KT 6SM -RA BR FEW014 18/16 A3001",
-      "flight_category": "VFR",
-      "visibility_sm": 6.0,
-      "visibility_display": "6 SM",
-      "ceiling_ft_agl": null,
-      "ceiling_display": "No BKN/OVC ceiling reported",
-      "wind_display": "120\u00b0 @ 16 kt G25",
-      "altimeter_display": "30.01 inHg",
-      "observation_time": 1797184500
-    },
-    "KMAI": {
-      "raw_metar": "METAR KMAI 131753Z AUTO 18004KT 10SM -RA OVC100 16/15 A3010 RMK AO1 RAB22 SLP192 P0001 60002 T01610150 10161 20122 56020",
-      "flight_category": "VFR",
-      "visibility_sm": 10.0,
-      "visibility_display": "10+ SM",
-      "ceiling_ft_agl": 10000.0,
-      "ceiling_display": "10,000 ft AGL",
-      "wind_display": "180\u00b0 @ 4 kt",
-      "altimeter_display": "30.10 inHg",
-      "observation_time": 1797184380
-    },
-    "KMOB": {
-      "raw_metar": "SPECI KMOB 131818Z 12014G20KT 7SM SCT011 SCT045 18/17 A2990 RMK AO2 PK WND 11027/1757 T01830167",
-      "flight_category": "VFR",
-      "visibility_sm": 7.0,
-      "visibility_display": "7 SM",
-      "ceiling_ft_agl": null,
-      "ceiling_display": "No BKN/OVC ceiling reported",
-      "wind_display": "120\u00b0 @ 14 kt G20",
-      "altimeter_display": "29.90 inHg",
-      "observation_time": 1797185880
+      "observation_time": 1797188160
     },
     "KNDZ": {
-      "raw_metar": "METAR KNDZ 131756Z AUTO 11019G26KT -RA OVC110 16/14 A3002 RMK AO2 PK WND 11026/1755 SLP153 P0003 60027 T01610144 10167 20150 58014 $",
+      "raw_metar": "METAR KNDZ 131856Z AUTO 15014KT -RA OVC100 17/15 A2998 RMK AO2 SLP138 P0002 T01670150 $",
       "flight_category": "VFR",
       "visibility_sm": null,
       "visibility_display": "---",
-      "ceiling_ft_agl": 11000.0,
-      "ceiling_display": "11,000 ft AGL",
-      "wind_display": "110\u00b0 @ 19 kt G26",
-      "altimeter_display": "30.02 inHg",
-      "observation_time": 1797184560
+      "ceiling_ft_agl": 10000.0,
+      "ceiling_display": "10,000 ft AGL",
+      "wind_display": "150\u00b0 @ 14 kt",
+      "altimeter_display": "29.98 inHg",
+      "observation_time": 1797188160
     },
     "KNPA": {
-      "raw_metar": "METAR KNPA 131756Z 12024G33KT 7SM FEW060 BKN080 OVC100 18/16 A3001 RMK PK WND 12039/1732 RAE26 SLP164 FIRST T2 SET P0002 60049 T01780156 10183 20161 58018",
+      "raw_metar": "METAR KNPA 131856Z 12024G35KT 7SM SCT011 OVC070 18/16 A2996 RMK PK WND 12035/1853 RAB1757E43 SLP146 T2 SET P0001 T01830161",
       "flight_category": "VFR",
       "visibility_sm": 7.0,
       "visibility_display": "7 SM",
-      "ceiling_ft_agl": 8000.0,
-      "ceiling_display": "8,000 ft AGL",
-      "wind_display": "120\u00b0 @ 24 kt G33",
-      "altimeter_display": "30.01 inHg",
-      "observation_time": 1797184560
+      "ceiling_ft_agl": 7000.0,
+      "ceiling_display": "7,000 ft AGL",
+      "wind_display": "120\u00b0 @ 24 kt G35",
+      "altimeter_display": "29.96 inHg",
+      "observation_time": 1797188160
     },
     "KPNS": {
-      "raw_metar": "METAR KPNS 131753Z AUTO 13022G29KT 10SM OVC095 17/16 A3002 RMK AO2 PK WND 11030/1716 RAE44 SLP167 P0002 60051 T01720156 10178 20161 58020",
+      "raw_metar": "METAR KPNS 131853Z AUTO 12017G27KT 10SM -RA OVC075 17/16 A2997 RMK AO2 PK WND 13030/1754 RAB09 SLP149 P0001 T01720156",
       "flight_category": "VFR",
       "visibility_sm": 10.0,
       "visibility_display": "10+ SM",
-      "ceiling_ft_agl": 9500.0,
-      "ceiling_display": "9,500 ft AGL",
-      "wind_display": "130\u00b0 @ 22 kt G29",
-      "altimeter_display": "30.02 inHg",
-      "observation_time": 1797184380
+      "ceiling_ft_agl": 7500.0,
+      "ceiling_display": "7,500 ft AGL",
+      "wind_display": "120\u00b0 @ 17 kt G27",
+      "altimeter_display": "29.97 inHg",
+      "observation_time": 1797187980
     },
     "KPQL": {
-      "raw_metar": "METAR KPQL 131753Z 12016G27KT 10SM FEW011 18/16 A2991 RMK AO2 PK WND 13039/1656 RAE52 SLP130 P0001 60013 T01780156 10178 20161 58045",
+      "raw_metar": "METAR KPQL 131853Z 12017G27KT 10SM -RA SCT015 19/16 A2988 RMK AO2 PK WND 11030/1841 RAB07 SLP120 P0000 T01890161",
       "flight_category": "VFR",
       "visibility_sm": 10.0,
       "visibility_display": "10+ SM",
       "ceiling_ft_agl": null,
       "ceiling_display": "No BKN/OVC ceiling reported",
-      "wind_display": "120\u00b0 @ 16 kt G27",
-      "altimeter_display": "29.91 inHg",
-      "observation_time": 1797184380
+      "wind_display": "120\u00b0 @ 17 kt G27",
+      "altimeter_display": "29.88 inHg",
+      "observation_time": 1797187980
     },
     "KTLH": {
-      "raw_metar": "METAR KTLH 131753Z 10007KT 10SM FEW080 OVC100 17/16 A3014 RMK AO2 RAE50 SLP205 P0005 60025 T01670156 10167 20128 58019 $",
+      "raw_metar": "METAR KTLH 131853Z 07006KT 10SM FEW080 OVC100 17/16 A3010 RMK AO2 SLP193 T01720156 $",
       "flight_category": "VFR",
       "visibility_sm": 10.0,
       "visibility_display": "10+ SM",
       "ceiling_ft_agl": 10000.0,
       "ceiling_display": "10,000 ft AGL",
-      "wind_display": "100\u00b0 @ 7 kt",
-      "altimeter_display": "30.14 inHg",
-      "observation_time": 1797184380
+      "wind_display": "070\u00b0 @ 6 kt",
+      "altimeter_display": "30.10 inHg",
+      "observation_time": 1797187980
+    },
+    "KHSA": {
+      "raw_metar": "METAR KHSA 131850Z 13013G21KT 7SM SCT015 19/16 A2989",
+      "flight_category": "VFR",
+      "visibility_sm": 7.0,
+      "visibility_display": "7 SM",
+      "ceiling_ft_agl": null,
+      "ceiling_display": "No BKN/OVC ceiling reported",
+      "wind_display": "130\u00b0 @ 13 kt G21",
+      "altimeter_display": "29.89 inHg",
+      "observation_time": 1797187800
     }
   },
   "tafs": {
@@ -159,34 +159,34 @@
     "matches": [],
     "active_sigmets": [
       {
-        "label": "WSUS31 KKCI 131755\nMKCE WST 131755\nCONVECTIVE SIGMET 11E\nVALID UNTIL 1855Z\nFL AND FL AL CSTL WTRS\nFROM 70SSE CEW-60S TLH-60WSW PIE-160WSW SRQ-160ESE LEV-70SSE CEW\nAREA EMBD TS MOV FROM 22035KT. TOPS TO FL440.\nREF INTL SIGMET ALFA SERIES.",
+        "label": "WSUS31 KKCI 131855\nMKCE WST 131855\nCONVECTIVE SIGMET 12E\nVALID UNTIL 1955Z\nFL AL CSTL WTRS\nFROM 70S TLH-70WSW PIE-160WSW SRQ-150ESE LEV-90S CEW-70S TLH\nAREA EMBD TS MOV FROM 22035KT. TOPS TO FL440.\nREF INTL SIGMET ALFA SERIES.",
         "geometry": {
           "type": "Polygon",
           "coordinates": [
             [
               [
-                -86.156,
-                29.757
-              ],
-              [
                 -84.37,
-                29.562
+                29.395
               ],
               [
-                -83.716,
-                27.516
+                -83.888,
+                27.45
               ],
               [
                 -85.284,
                 26.333
               ],
               [
-                -87.322,
-                28.111
+                -87.494,
+                28.18
               ],
               [
-                -86.156,
-                29.757
+                -86.68,
+                29.333
+              ],
+              [
+                -84.37,
+                29.395
               ]
             ]
           ]
@@ -196,9 +196,9 @@
           "airSigmetType": "SIGMET",
           "alphaChar": "E",
           "hazard": "CONVECTIVE",
-          "seriesId": "11E",
-          "validTimeFrom": "2026-12-13T17:55:00.000Z",
-          "validTimeTo": "2026-12-13T18:55:00.000Z",
+          "seriesId": "12E",
+          "validTimeFrom": "2026-12-13T18:55:00.000Z",
+          "validTimeTo": "2026-12-13T19:55:00.000Z",
           "severity": 5,
           "altitudeHi1": 44000,
           "altitudeHi2": 44000,
@@ -206,34 +206,38 @@
           "altitudeLow2": null,
           "movementDir": 220,
           "movementSpd": 35,
-          "rawAirSigmet": "WSUS31 KKCI 131755\nMKCE WST 131755\nCONVECTIVE SIGMET 11E\nVALID UNTIL 1855Z\nFL AND FL AL CSTL WTRS\nFROM 70SSE CEW-60S TLH-60WSW PIE-160WSW SRQ-160ESE LEV-70SSE CEW\nAREA EMBD TS MOV FROM 22035KT. TOPS TO FL440.\nREF INTL SIGMET ALFA SERIES."
+          "rawAirSigmet": "WSUS31 KKCI 131855\nMKCE WST 131855\nCONVECTIVE SIGMET 12E\nVALID UNTIL 1955Z\nFL AL CSTL WTRS\nFROM 70S TLH-70WSW PIE-160WSW SRQ-150ESE LEV-90S CEW-70S TLH\nAREA EMBD TS MOV FROM 22035KT. TOPS TO FL440.\nREF INTL SIGMET ALFA SERIES."
         }
       },
       {
-        "label": "WSUS32 KKCI 131755\nMKCC WST 131755\nCONVECTIVE SIGMET 55C\nVALID UNTIL 1855Z\nLA AND FL AL MS LA CSTL WTRS\nFROM 90SSW LSU-110S CEW-160ESE LEV-130WSW LEV-90SSW LSU\nAREA EMBD TS MOV FROM 23040KT. TOPS TO FL380.\nREF INTL SIGMET ALFA SERIES.",
+        "label": "WSUS32 KKCI 131855\nMKCC WST 131855\nCONVECTIVE SIGMET 59C\nVALID UNTIL 1955Z\nTX\nFROM 50S SPS-40W TTT-20ENE CWK-30SSW JCT-50ENE SJT-50S SPS\nDVLPG AREA TS MOV FROM 23040KT. TOPS TO FL380.",
         "geometry": {
           "type": "Polygon",
           "coordinates": [
             [
               [
-                -91.942,
-                29.09
+                -98.59,
+                33.158
               ],
               [
-                -86.68,
-                29
+                -97.832,
+                32.868
               ],
               [
-                -87.322,
-                28.111
+                -97.174,
+                30.51
               ],
               [
-                -92.361,
-                28.316
+                -100.036,
+                30.137
               ],
               [
-                -91.942,
-                29.09
+                -99.56,
+                31.702
+              ],
+              [
+                -98.59,
+                33.158
               ]
             ]
           ]
@@ -243,9 +247,9 @@
           "airSigmetType": "SIGMET",
           "alphaChar": "C",
           "hazard": "CONVECTIVE",
-          "seriesId": "55C",
-          "validTimeFrom": "2026-12-13T17:55:00.000Z",
-          "validTimeTo": "2026-12-13T18:55:00.000Z",
+          "seriesId": "59C",
+          "validTimeFrom": "2026-12-13T18:55:00.000Z",
+          "validTimeTo": "2026-12-13T19:55:00.000Z",
           "severity": 5,
           "altitudeHi1": 38000,
           "altitudeHi2": 38000,
@@ -253,38 +257,38 @@
           "altitudeLow2": null,
           "movementDir": 230,
           "movementSpd": 40,
-          "rawAirSigmet": "WSUS32 KKCI 131755\nMKCC WST 131755\nCONVECTIVE SIGMET 55C\nVALID UNTIL 1855Z\nLA AND FL AL MS LA CSTL WTRS\nFROM 90SSW LSU-110S CEW-160ESE LEV-130WSW LEV-90SSW LSU\nAREA EMBD TS MOV FROM 23040KT. TOPS TO FL380.\nREF INTL SIGMET ALFA SERIES."
+          "rawAirSigmet": "WSUS32 KKCI 131855\nMKCC WST 131855\nCONVECTIVE SIGMET 59C\nVALID UNTIL 1955Z\nTX\nFROM 50S SPS-40W TTT-20ENE CWK-30SSW JCT-50ENE SJT-50S SPS\nDVLPG AREA TS MOV FROM 23040KT. TOPS TO FL380."
         }
       },
       {
-        "label": "WSUS32 KKCI 131755\nMKCC WST 131755\nCONVECTIVE SIGMET 56C\nVALID UNTIL 1855Z\nLA TX AND CSTL WTRS\nFROM 10W LFK-20NNW LSU-130WSW LEV-130SE PSX-50S PSX-10W LFK\nAREA TS MOV FROM 23025KT. TOPS ABV FL450.\nREF INTL SIGMET ALFA SERIES.",
+        "label": "WSUS32 KKCI 131855\nMKCC WST 131855\nCONVECTIVE SIGMET 60C\nVALID UNTIL 1955Z\nLA TX AND CSTL WTRS\nFROM 40NNW LFK-20SE AEX-60SSE LEV-120SE PSX-30WNW PSX-40NNW LFK\nAREA SEV EMBD TS MOV FROM 24030KT. TOPS ABV FL450.\nHAIL TO 1 IN...WIND GUSTS TO 50KT POSS.\nREF INTL SIGMET ALFA SERIES.",
         "geometry": {
           "type": "Polygon",
           "coordinates": [
             [
               [
-                -94.914,
-                31.16
+                -95.026,
+                31.772
               ],
               [
-                -91.451,
-                30.786
+                -92.225,
+                31.024
               ],
               [
-                -92.361,
-                28.316
+                -89.657,
+                28.26
               ],
               [
-                -94.59,
-                27.22
+                -94.721,
+                27.339
               ],
               [
-                -96.31,
-                27.928
+                -96.839,
+                28.946
               ],
               [
-                -94.914,
-                31.16
+                -95.026,
+                31.772
               ]
             ]
           ]
@@ -294,44 +298,44 @@
           "airSigmetType": "SIGMET",
           "alphaChar": "C",
           "hazard": "CONVECTIVE",
-          "seriesId": "56C",
-          "validTimeFrom": "2026-12-13T17:55:00.000Z",
-          "validTimeTo": "2026-12-13T18:55:00.000Z",
+          "seriesId": "60C",
+          "validTimeFrom": "2026-12-13T18:55:00.000Z",
+          "validTimeTo": "2026-12-13T19:55:00.000Z",
           "severity": 5,
           "altitudeHi1": 45000,
           "altitudeHi2": 45000,
           "altitudeLow1": null,
           "altitudeLow2": null,
-          "movementDir": 230,
-          "movementSpd": 25,
-          "rawAirSigmet": "WSUS32 KKCI 131755\nMKCC WST 131755\nCONVECTIVE SIGMET 56C\nVALID UNTIL 1855Z\nLA TX AND CSTL WTRS\nFROM 10W LFK-20NNW LSU-130WSW LEV-130SE PSX-50S PSX-10W LFK\nAREA TS MOV FROM 23025KT. TOPS ABV FL450.\nREF INTL SIGMET ALFA SERIES."
+          "movementDir": 240,
+          "movementSpd": 30,
+          "rawAirSigmet": "WSUS32 KKCI 131855\nMKCC WST 131855\nCONVECTIVE SIGMET 60C\nVALID UNTIL 1955Z\nLA TX AND CSTL WTRS\nFROM 40NNW LFK-20SE AEX-60SSE LEV-120SE PSX-30WNW PSX-40NNW LFK\nAREA SEV EMBD TS MOV FROM 24030KT. TOPS ABV FL450.\nHAIL TO 1 IN...WIND GUSTS TO 50KT POSS.\nREF INTL SIGMET ALFA SERIES."
         }
       },
       {
-        "label": "WSUS32 KKCI 131755\nMKCC WST 131755\nCONVECTIVE SIGMET 57C\nVALID UNTIL 1855Z\nMS LA\nFROM 40SSE MLU-40NNW LSU-20WSW AEX-40NNW AEX-40SSE MLU\nAREA TS MOV FROM 26025KT. TOPS TO FL390.",
+        "label": "WSUS32 KKCI 131855\nMKCC WST 131855\nCONVECTIVE SIGMET 61C\nVALID UNTIL 1955Z\nMS LA\nFROM 50WSW MHZ-40W MCB-20E AEX-30S MLU-50WSW MHZ\nAREA TS MOV FROM 26025KT. TOPS TO FL340.",
         "geometry": {
           "type": "Polygon",
           "coordinates": [
             [
               [
-                -91.724,
-                31.907
+                -91.004,
+                32.102
               ],
               [
-                -91.604,
-                31.092
+                -91.039,
+                31.298
               ],
               [
-                -92.858,
-                31.129
+                -92.111,
+                31.259
               ],
               [
-                -92.806,
-                31.872
+                -92.03,
+                32.021
               ],
               [
-                -91.724,
-                31.907
+                -91.004,
+                32.102
               ]
             ]
           ]
@@ -341,44 +345,48 @@
           "airSigmetType": "SIGMET",
           "alphaChar": "C",
           "hazard": "CONVECTIVE",
-          "seriesId": "57C",
-          "validTimeFrom": "2026-12-13T17:55:00.000Z",
-          "validTimeTo": "2026-12-13T18:55:00.000Z",
+          "seriesId": "61C",
+          "validTimeFrom": "2026-12-13T18:55:00.000Z",
+          "validTimeTo": "2026-12-13T19:55:00.000Z",
           "severity": 5,
-          "altitudeHi1": 39000,
-          "altitudeHi2": 39000,
+          "altitudeHi1": 34000,
+          "altitudeHi2": 34000,
           "altitudeLow1": null,
           "altitudeLow2": null,
           "movementDir": 260,
           "movementSpd": 25,
-          "rawAirSigmet": "WSUS32 KKCI 131755\nMKCC WST 131755\nCONVECTIVE SIGMET 57C\nVALID UNTIL 1855Z\nMS LA\nFROM 40SSE MLU-40NNW LSU-20WSW AEX-40NNW AEX-40SSE MLU\nAREA TS MOV FROM 26025KT. TOPS TO FL390."
+          "rawAirSigmet": "WSUS32 KKCI 131855\nMKCC WST 131855\nCONVECTIVE SIGMET 61C\nVALID UNTIL 1955Z\nMS LA\nFROM 50WSW MHZ-40W MCB-20E AEX-30S MLU-50WSW MHZ\nAREA TS MOV FROM 26025KT. TOPS TO FL340."
         }
       },
       {
-        "label": "WSUS32 KKCI 131755\nMKCC WST 131755\nCONVECTIVE SIGMET 58C\nVALID UNTIL 1855Z\nAR TX OK\nFROM 40SE MLC-40N TXK-40WSW TXK-60ENE TTT-40SE MLC\nAREA TS MOV FROM 24025KT. TOPS TO FL350.",
+        "label": "WSUS32 KKCI 131855\nMKCC WST 131855\nCONVECTIVE SIGMET 62C\nVALID UNTIL 1955Z\nAR TX OK\nFROM 40NW FSM-60NE TXK-30WSW TXK-30ENE SPS-50E OKC-40NW FSM\nAREA TS MOV FROM 24025KT. TOPS TO FL320.",
         "geometry": {
           "type": "Polygon",
           "coordinates": [
             [
               [
-                -95.21,
-                34.378
+                -94.851,
+                35.849
               ],
               [
-                -94.07,
-                34.175
+                -93.216,
+                34.213
               ],
               [
-                -94.802,
-                33.248
+                -94.62,
+                33.314
               ],
               [
-                -95.941,
-                33.255
+                -98.035,
+                34.184
               ],
               [
-                -95.21,
-                34.378
+                -96.59,
+                35.356
+              ],
+              [
+                -94.851,
+                35.849
               ]
             ]
           ]
@@ -388,17 +396,17 @@
           "airSigmetType": "SIGMET",
           "alphaChar": "C",
           "hazard": "CONVECTIVE",
-          "seriesId": "58C",
-          "validTimeFrom": "2026-12-13T17:55:00.000Z",
-          "validTimeTo": "2026-12-13T18:55:00.000Z",
+          "seriesId": "62C",
+          "validTimeFrom": "2026-12-13T18:55:00.000Z",
+          "validTimeTo": "2026-12-13T19:55:00.000Z",
           "severity": 5,
-          "altitudeHi1": 35000,
-          "altitudeHi2": 35000,
+          "altitudeHi1": 32000,
+          "altitudeHi2": 32000,
           "altitudeLow1": null,
           "altitudeLow2": null,
           "movementDir": 240,
           "movementSpd": 25,
-          "rawAirSigmet": "WSUS32 KKCI 131755\nMKCC WST 131755\nCONVECTIVE SIGMET 58C\nVALID UNTIL 1855Z\nAR TX OK\nFROM 40SE MLC-40N TXK-40WSW TXK-60ENE TTT-40SE MLC\nAREA TS MOV FROM 24025KT. TOPS TO FL350."
+          "rawAirSigmet": "WSUS32 KKCI 131855\nMKCC WST 131855\nCONVECTIVE SIGMET 62C\nVALID UNTIL 1955Z\nAR TX OK\nFROM 40NW FSM-60NE TXK-30WSW TXK-30ENE SPS-50E OKC-40NW FSM\nAREA TS MOV FROM 24025KT. TOPS TO FL320."
         }
       }
     ]
