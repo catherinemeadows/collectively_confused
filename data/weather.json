@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T15:10:31.976640+00:00",
+  "generated_at": "2026-12-14T15:40:30.681558+00:00",
   "departure": "KNDZ",
   "airports": {
     "KBFM": {
@@ -25,15 +25,15 @@
       "observation_time": 1797259980
     },
     "KDHN": {
-      "raw_metar": "METAR KDHN 141453Z 00000KT 10SM SCT005 19/18 A2977 RMK AO1 SLP077 T01890183 53011",
-      "flight_category": "VFR",
+      "raw_metar": "SPECI KDHN 141518Z 00000KT 10SM BKN005 BKN010 19/18 A2977 RMK AO1 CIG 005V008 T01890183",
+      "flight_category": "IFR",
       "visibility_sm": 10.0,
       "visibility_display": "10+ SM",
-      "ceiling_ft_agl": null,
-      "ceiling_display": "No BKN/OVC ceiling reported",
+      "ceiling_ft_agl": 500.0,
+      "ceiling_display": "500 ft AGL",
       "wind_display": "Calm",
       "altimeter_display": "29.77 inHg",
-      "observation_time": 1797259980
+      "observation_time": 1797261480
     },
     "KGPT": {
       "raw_metar": "METAR KGPT 141453Z 34003KT 10SM FEW020 19/18 A2971 RMK AO2 SLP060 T01890178 51013",
@@ -80,15 +80,15 @@
       "observation_time": 1797259980
     },
     "KMOB": {
-      "raw_metar": "METAR KMOB 141456Z 32003KT 7SM FEW005 SCT014 BKN080 19/18 A2972 RMK AO2 SLP062 T01940183 51015",
-      "flight_category": "VFR",
+      "raw_metar": "SPECI KMOB 141525Z VRB05KT 7SM BKN009 BKN080 BKN220 20/18 A2974 RMK AO2 T02000178",
+      "flight_category": "IFR",
       "visibility_sm": 7.0,
       "visibility_display": "7 SM",
-      "ceiling_ft_agl": 8000.0,
-      "ceiling_display": "8,000 ft AGL",
-      "wind_display": "320\u00b0 @ 3 kt",
-      "altimeter_display": "29.72 inHg",
-      "observation_time": 1797260160
+      "ceiling_ft_agl": 900.0,
+      "ceiling_display": "900 ft AGL",
+      "wind_display": "VRB @ 5 kt",
+      "altimeter_display": "29.74 inHg",
+      "observation_time": 1797261900
     },
     "KNDZ": {
       "raw_metar": "METAR KNDZ 141456Z 00000KT 10SM FEW025 SCT100 BKN200 BKN250 21/19 A2973 RMK AO2 SLP052 T02060189 51021 $",
@@ -113,15 +113,26 @@
       "observation_time": 1797260160
     },
     "KPNS": {
-      "raw_metar": "METAR KPNS 141453Z AUTO 31004KT 10SM CLR 21/19 A2973 RMK AO2 SLP068 T02060189 $",
+      "raw_metar": "SPECI KPNS 141527Z AUTO 30006KT 10SM BKN015 21/19 A2974 RMK AO2 T02060189 $",
+      "flight_category": "MVFR",
+      "visibility_sm": 10.0,
+      "visibility_display": "10+ SM",
+      "ceiling_ft_agl": 1500.0,
+      "ceiling_display": "1,500 ft AGL",
+      "wind_display": "300\u00b0 @ 6 kt",
+      "altimeter_display": "29.74 inHg",
+      "observation_time": 1797262020
+    },
+    "KPQL": {
+      "raw_metar": "SPECI KPQL 141518Z 00000KT 10SM FEW008 19/18 A2972 RMK AO2 T01940183",
       "flight_category": "VFR",
       "visibility_sm": 10.0,
       "visibility_display": "10+ SM",
       "ceiling_ft_agl": null,
       "ceiling_display": "No BKN/OVC ceiling reported",
-      "wind_display": "310\u00b0 @ 4 kt",
-      "altimeter_display": "29.73 inHg",
-      "observation_time": 1797259980
+      "wind_display": "Calm",
+      "altimeter_display": "29.72 inHg",
+      "observation_time": 1797261480
     },
     "KTLH": {
       "raw_metar": "METAR KTLH 141453Z 22006KT 10SM BKN010 OVC110 21/20 A2974 RMK AO2 RAB10E21 SLP071 P0000 60000 T02060200 53017 $",
@@ -133,22 +144,11 @@
       "wind_display": "220\u00b0 @ 6 kt",
       "altimeter_display": "29.74 inHg",
       "observation_time": 1797259980
-    },
-    "KPQL": {
-      "raw_metar": "METAR KPQL 141453Z 00000KT 10SM CLR 19/18 A2971 RMK AO2 SLP061 T01940178 53011",
-      "flight_category": "VFR",
-      "visibility_sm": 10.0,
-      "visibility_display": "10+ SM",
-      "ceiling_ft_agl": null,
-      "ceiling_display": "No BKN/OVC ceiling reported",
-      "wind_display": "Calm",
-      "altimeter_display": "29.71 inHg",
-      "observation_time": 1797259980
     }
   },
   "tafs": {
     "KNSE": {
-      "raw_taf": "TAF AMD KNSE 141300Z 1413/1507 20008KT 9999 VCSH SCT120 BKN190 BKN250 QNH2969INS FM141700 23010KT 9999 VCSH SCT010 BKN040 BKN120 BKN250 QNH2970INS TEMPO 1418/1423 VRB15G25KT 4800 TSRA BKN008 BKN015CB OVC030 FM150200 30010G16KT 9999 BKN009 OVC015 QNH2974INS TX21/1420Z TN19/1414Z AMD 1323 FN20071"
+      "raw_taf": "TAF KNSE 141500Z 1415/1515 20006KT 9999 SCT020 SCT100 BKN170 BKN250 QNH2969INS TEMPO 1415/1418 SCT008 BKN020 BKN080 OVC150 FM141800 25008KT 9999 VCSH SCT010 BKN025 BKN100 BKN250 QNH2966INS TEMPO 1419/1423 VRB15G25KT 4800 TSRA BKN006 BKN015CB BECMG 1502/1504 30010G16KT 9999 NSW BKN008 OVC015 QNH2977INS FM151000 31013G20KT 9999 SCT010 BKN020 QNH2985INS TX21/1415Z TN06/1512Z FN20071"
     },
     "KNDZ": {
       "raw_taf": "TAF unavailable"
