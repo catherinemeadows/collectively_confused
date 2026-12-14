@@ -1,7 +1,29 @@
 {
-  "generated_at": "2026-12-14T06:31:56.260381+00:00",
+  "generated_at": "2026-12-14T06:40:16.564567+00:00",
   "departure": "KNDZ",
   "airports": {
+    "KBFM": {
+      "raw_metar": "METAR KBFM 140553Z AUTO 13013KT 10SM SCT110 17/16 A2970 RMK AO2 RAE0459B28E43 PRESFR SLP057 P0000 60008 T01670161 10183 20156 401890156 58069",
+      "flight_category": "VFR",
+      "visibility_sm": 10.0,
+      "visibility_display": "10+ SM",
+      "ceiling_ft_agl": null,
+      "ceiling_display": "No BKN/OVC ceiling reported",
+      "wind_display": "130\u00b0 @ 13 kt",
+      "altimeter_display": "29.70 inHg",
+      "observation_time": 1797227580
+    },
+    "KCEW": {
+      "raw_metar": "METAR KCEW 140553Z AUTO 7SM -RA SCT005 BKN035 OVC065 18/17 A2982 RMK AO2 SLP098 P0010 60032 T01780172 10178 20167 401780100 58020",
+      "flight_category": "VFR",
+      "visibility_sm": 7.0,
+      "visibility_display": "7 SM",
+      "ceiling_ft_agl": 3500.0,
+      "ceiling_display": "3,500 ft AGL",
+      "wind_display": "---",
+      "altimeter_display": "29.82 inHg",
+      "observation_time": 1797227580
+    },
     "KDHN": {
       "raw_metar": "SPECI KDHN 140620Z AUTO 14010KT 10SM -RA SCT006 BKN019 OVC100 17/17 A2984 RMK AO1 P0002 T01720167",
       "flight_category": "MVFR",
@@ -80,15 +102,15 @@
       "observation_time": 1797215400
     },
     "KPNS": {
-      "raw_metar": "SPECI KPNS 140611Z AUTO 14009KT 8SM BKN014 20/19 A2975 RMK AO2 PRESFR T02000189",
-      "flight_category": "MVFR",
-      "visibility_sm": 8.0,
-      "visibility_display": "8 SM",
-      "ceiling_ft_agl": 1400.0,
-      "ceiling_display": "1,400 ft AGL",
-      "wind_display": "140\u00b0 @ 9 kt",
-      "altimeter_display": "29.75 inHg",
-      "observation_time": 1797228660
+      "raw_metar": "SPECI KPNS 140636Z AUTO 15015G22KT 10SM SCT013 20/19 A2971 RMK AO2 T02000189",
+      "flight_category": "VFR",
+      "visibility_sm": 10.0,
+      "visibility_display": "10+ SM",
+      "ceiling_ft_agl": null,
+      "ceiling_display": "No BKN/OVC ceiling reported",
+      "wind_display": "150\u00b0 @ 15 kt G22",
+      "altimeter_display": "29.71 inHg",
+      "observation_time": 1797230160
     },
     "KPQL": {
       "raw_metar": "METAR KPQL 140553Z AUTO 13009G18KT 10SM BKN006 18/17 A2967 RMK AO2 RAB0458E33 CIG 004V008 SLP049 P0001 60064 T01780172 10183 20167 401940156 58038",
@@ -113,37 +135,15 @@
       "observation_time": 1797227580
     },
     "KJKA": {
-      "raw_metar": "METAR KJKA 140615Z AUTO 15007G16KT 9SM FEW009 FEW055 SCT100 20/20 A2971 RMK AO2",
-      "flight_category": "VFR",
-      "visibility_sm": 9.0,
-      "visibility_display": "9 SM",
-      "ceiling_ft_agl": null,
-      "ceiling_display": "No BKN/OVC ceiling reported",
-      "wind_display": "150\u00b0 @ 7 kt G16",
-      "altimeter_display": "29.71 inHg",
-      "observation_time": 1797228900
-    },
-    "KBFM": {
-      "raw_metar": "METAR KBFM 140553Z AUTO 13013KT 10SM SCT110 17/16 A2970 RMK AO2 RAE0459B28E43 PRESFR SLP057 P0000 60008 T01670161 10183 20156 401890156 58069",
+      "raw_metar": "METAR KJKA 140635Z AUTO 15010G16KT 10SM CLR 20/20 A2969 RMK AO2",
       "flight_category": "VFR",
       "visibility_sm": 10.0,
       "visibility_display": "10+ SM",
       "ceiling_ft_agl": null,
       "ceiling_display": "No BKN/OVC ceiling reported",
-      "wind_display": "130\u00b0 @ 13 kt",
-      "altimeter_display": "29.70 inHg",
-      "observation_time": 1797227580
-    },
-    "KCEW": {
-      "raw_metar": "METAR KCEW 140553Z AUTO 7SM -RA SCT005 BKN035 OVC065 18/17 A2982 RMK AO2 SLP098 P0010 60032 T01780172 10178 20167 401780100 58020",
-      "flight_category": "VFR",
-      "visibility_sm": 7.0,
-      "visibility_display": "7 SM",
-      "ceiling_ft_agl": 3500.0,
-      "ceiling_display": "3,500 ft AGL",
-      "wind_display": "---",
-      "altimeter_display": "29.82 inHg",
-      "observation_time": 1797227580
+      "wind_display": "150\u00b0 @ 10 kt G16",
+      "altimeter_display": "29.69 inHg",
+      "observation_time": 1797230100
     }
   },
   "tafs": {
