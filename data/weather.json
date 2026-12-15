@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T17:10:28.289163+00:00",
+  "generated_at": "2026-12-15T17:40:26.881483+00:00",
   "departure": "KNDZ",
   "airports": {
     "KBFM": {
@@ -46,28 +46,6 @@
       "altimeter_display": "30.07 inHg",
       "observation_time": 1797353580
     },
-    "KHSA": {
-      "raw_metar": "METAR KHSA 151650Z 36009G15KT 10SM CLR 09/00 A3008",
-      "flight_category": "VFR",
-      "visibility_sm": 10.0,
-      "visibility_display": "10+ SM",
-      "ceiling_ft_agl": null,
-      "ceiling_display": "No BKN/OVC ceiling reported",
-      "wind_display": "360\u00b0 @ 9 kt G15",
-      "altimeter_display": "30.08 inHg",
-      "observation_time": 1797353400
-    },
-    "KJKA": {
-      "raw_metar": "METAR KJKA 151656Z 33010G17KT 10SM SCT021 07/01 A3004",
-      "flight_category": "VFR",
-      "visibility_sm": 10.0,
-      "visibility_display": "10+ SM",
-      "ceiling_ft_agl": null,
-      "ceiling_display": "No BKN/OVC ceiling reported",
-      "wind_display": "330\u00b0 @ 10 kt G17",
-      "altimeter_display": "30.04 inHg",
-      "observation_time": 1797353760
-    },
     "KMAI": {
       "raw_metar": "METAR KMAI 151653Z AUTO 28013KT 10SM OVC022 08/03 A2996 RMK AO1 SLP145 T00780033",
       "flight_category": "MVFR",
@@ -90,6 +68,17 @@
       "altimeter_display": "30.05 inHg",
       "observation_time": 1797353760
     },
+    "KNDZ": {
+      "raw_metar": "METAR KNDZ 151656Z 34011G20KT 10SM BKN027 BKN250 06/00 A3003 RMK AO2 SLP155 T00610000 $",
+      "flight_category": "MVFR",
+      "visibility_sm": 10.0,
+      "visibility_display": "10+ SM",
+      "ceiling_ft_agl": 2700.0,
+      "ceiling_display": "2,700 ft AGL",
+      "wind_display": "340\u00b0 @ 11 kt G20",
+      "altimeter_display": "30.03 inHg",
+      "observation_time": 1797353760
+    },
     "KNPA": {
       "raw_metar": "METAR KNPA 151656Z 35011G17KT 10SM BKN027 07/01 A3003 RMK AO2 SLP171 T00670006 $",
       "flight_category": "MVFR",
@@ -102,15 +91,15 @@
       "observation_time": 1797353760
     },
     "KPNS": {
-      "raw_metar": "METAR KPNS 151653Z COR 34014G20KT 10SM OVC028 07/00 A3003 RMK AO2 SLP171 T00720000",
+      "raw_metar": "SPECI KPNS 151712Z 32010KT 10SM OVC028 07/01 A3002 RMK AO2 T00670006",
       "flight_category": "MVFR",
       "visibility_sm": 10.0,
       "visibility_display": "10+ SM",
       "ceiling_ft_agl": 2800.0,
       "ceiling_display": "2,800 ft AGL",
-      "wind_display": "340\u00b0 @ 14 kt G20",
-      "altimeter_display": "30.03 inHg",
-      "observation_time": 1797353580
+      "wind_display": "320\u00b0 @ 10 kt",
+      "altimeter_display": "30.02 inHg",
+      "observation_time": 1797354720
     },
     "KPQL": {
       "raw_metar": "METAR KPQL 151653Z 33007G14KT 280V360 10SM CLR 10/01 A3005 RMK AO2 SLP176 T01000006",
@@ -134,16 +123,27 @@
       "altimeter_display": "29.90 inHg",
       "observation_time": 1797353580
     },
-    "KNDZ": {
-      "raw_metar": "METAR KNDZ 151556Z 32009G16KT 10SM BKN028 BKN250 06/00 A3002 RMK AO2 SLP154 T00610000 $",
-      "flight_category": "MVFR",
+    "KHSA": {
+      "raw_metar": "METAR KHSA 151650Z 36009G15KT 10SM CLR 09/00 A3008",
+      "flight_category": "VFR",
       "visibility_sm": 10.0,
       "visibility_display": "10+ SM",
-      "ceiling_ft_agl": 2800.0,
-      "ceiling_display": "2,800 ft AGL",
-      "wind_display": "320\u00b0 @ 9 kt G16",
-      "altimeter_display": "30.02 inHg",
-      "observation_time": 1797350160
+      "ceiling_ft_agl": null,
+      "ceiling_display": "No BKN/OVC ceiling reported",
+      "wind_display": "360\u00b0 @ 9 kt G15",
+      "altimeter_display": "30.08 inHg",
+      "observation_time": 1797353400
+    },
+    "KJKA": {
+      "raw_metar": "METAR KJKA 151656Z 33010G17KT 10SM SCT021 07/01 A3004",
+      "flight_category": "VFR",
+      "visibility_sm": 10.0,
+      "visibility_display": "10+ SM",
+      "ceiling_ft_agl": null,
+      "ceiling_display": "No BKN/OVC ceiling reported",
+      "wind_display": "330\u00b0 @ 10 kt G17",
+      "altimeter_display": "30.04 inHg",
+      "observation_time": 1797353760
     }
   },
   "tafs": {
