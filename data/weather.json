@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T14:10:18.459059+00:00",
+  "generated_at": "2026-12-15T14:40:29.659447+00:00",
   "departure": "KNDZ",
   "airports": {
     "KBFM": {
@@ -68,6 +68,17 @@
       "altimeter_display": "29.99 inHg",
       "observation_time": 1797342960
     },
+    "KMAI": {
+      "raw_metar": "SPECI KMAI 151417Z AUTO 30011KT 10SM BKN013 OVC021 09/07 A2991 RMK AO1 T00940072",
+      "flight_category": "MVFR",
+      "visibility_sm": 10.0,
+      "visibility_display": "10+ SM",
+      "ceiling_ft_agl": 1300.0,
+      "ceiling_display": "1,300 ft AGL",
+      "wind_display": "300\u00b0 @ 11 kt",
+      "altimeter_display": "29.91 inHg",
+      "observation_time": 1797344220
+    },
     "KMOB": {
       "raw_metar": "METAR KMOB 151356Z 31008KT 7SM OVC025 04/00 A3001 RMK AO2 SLP162 T00440000",
       "flight_category": "MVFR",
@@ -124,26 +135,15 @@
       "observation_time": 1797342780
     },
     "KTLH": {
-      "raw_metar": "METAR KTLH 151353Z 29014G25KT 9SM BKN009 OVC015 14/13 A2985 RMK AO2 SLP107 T01390128 $",
-      "flight_category": "IFR",
-      "visibility_sm": 9.0,
-      "visibility_display": "9 SM",
-      "ceiling_ft_agl": 900.0,
-      "ceiling_display": "900 ft AGL",
-      "wind_display": "290\u00b0 @ 14 kt G25",
-      "altimeter_display": "29.85 inHg",
-      "observation_time": 1797342780
-    },
-    "KMAI": {
-      "raw_metar": "METAR KMAI 151353Z AUTO 29007KT 10SM OVC019 10/08 A2990 RMK AO1 SLP122 T01000078",
+      "raw_metar": "SPECI KTLH 151430Z 29015KT 10SM BKN013 OVC027 14/12 A2986 RMK AO2 T01390122 $",
       "flight_category": "MVFR",
       "visibility_sm": 10.0,
       "visibility_display": "10+ SM",
-      "ceiling_ft_agl": 1900.0,
-      "ceiling_display": "1,900 ft AGL",
-      "wind_display": "290\u00b0 @ 7 kt",
-      "altimeter_display": "29.90 inHg",
-      "observation_time": 1797342780
+      "ceiling_ft_agl": 1300.0,
+      "ceiling_display": "1,300 ft AGL",
+      "wind_display": "290\u00b0 @ 15 kt",
+      "altimeter_display": "29.86 inHg",
+      "observation_time": 1797345000
     }
   },
   "tafs": {
