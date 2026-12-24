@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T13:10:19.148682+00:00",
+  "generated_at": "2026-12-24T13:40:24.460676+00:00",
   "departure": "KNDZ",
   "airports": {
     "KBFM": {
@@ -46,17 +46,6 @@
       "altimeter_display": "30.04 inHg",
       "observation_time": 1798116780
     },
-    "KHSA": {
-      "raw_metar": "METAR KHSA 240250Z 30005KT 10SM SCT040 15/11 A2978",
-      "flight_category": "VFR",
-      "visibility_sm": 10.0,
-      "visibility_display": "10+ SM",
-      "ceiling_ft_agl": null,
-      "ceiling_display": "No BKN/OVC ceiling reported",
-      "wind_display": "300\u00b0 @ 5 kt",
-      "altimeter_display": "29.78 inHg",
-      "observation_time": 1798080600
-    },
     "KJKA": {
       "raw_metar": "METAR KJKA 241255Z 32014G18KT 10SM FEW025 BKN100 08/03 A2999",
       "flight_category": "VFR",
@@ -69,15 +58,15 @@
       "observation_time": 1798116900
     },
     "KMAI": {
-      "raw_metar": "METAR KMAI 241253Z AUTO 31012KT 10SM FEW013 OVC080 12/10 A2988 RMK AO1 RAE23 SLP118 P0002 T01170100 $",
-      "flight_category": "VFR",
+      "raw_metar": "SPECI KMAI 241312Z AUTO 31012KT 10SM BKN015 OVC080 11/09 A2993 RMK AO1 RAB1254E10 PRESRR P0001 T01110089 $",
+      "flight_category": "MVFR",
       "visibility_sm": 10.0,
       "visibility_display": "10+ SM",
-      "ceiling_ft_agl": 8000.0,
-      "ceiling_display": "8,000 ft AGL",
+      "ceiling_ft_agl": 1500.0,
+      "ceiling_display": "1,500 ft AGL",
       "wind_display": "310\u00b0 @ 12 kt",
-      "altimeter_display": "29.88 inHg",
-      "observation_time": 1798116780
+      "altimeter_display": "29.93 inHg",
+      "observation_time": 1798117920
     },
     "KMOB": {
       "raw_metar": "METAR KMOB 241256Z 33009G20KT 10SM FEW022 BKN110 BKN160 04/M01 A3004 RMK AO2 SLP173 T00441006 $",
@@ -135,15 +124,26 @@
       "observation_time": 1798116780
     },
     "KTLH": {
-      "raw_metar": "METAR KTLH 241253Z 31007KT 10SM SCT028 OVC060 14/13 A2983 RMK AO2 RAB18E40 SLP102 P0010 T01390128",
+      "raw_metar": "SPECI KTLH 241316Z 28008KT 4SM +RA BR BKN039 OVC055 14/13 A2988 RMK AO2 RAB09 PRESRR P0004 T01390128",
+      "flight_category": "MVFR",
+      "visibility_sm": 4.0,
+      "visibility_display": "4 SM",
+      "ceiling_ft_agl": 3900.0,
+      "ceiling_display": "3,900 ft AGL",
+      "wind_display": "280\u00b0 @ 8 kt",
+      "altimeter_display": "29.88 inHg",
+      "observation_time": 1798118160
+    },
+    "KHSA": {
+      "raw_metar": "METAR KHSA 240250Z 30005KT 10SM SCT040 15/11 A2978",
       "flight_category": "VFR",
       "visibility_sm": 10.0,
       "visibility_display": "10+ SM",
-      "ceiling_ft_agl": 6000.0,
-      "ceiling_display": "6,000 ft AGL",
-      "wind_display": "310\u00b0 @ 7 kt",
-      "altimeter_display": "29.83 inHg",
-      "observation_time": 1798116780
+      "ceiling_ft_agl": null,
+      "ceiling_display": "No BKN/OVC ceiling reported",
+      "wind_display": "300\u00b0 @ 5 kt",
+      "altimeter_display": "29.78 inHg",
+      "observation_time": 1798080600
     }
   },
   "tafs": {
