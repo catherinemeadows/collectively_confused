@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T19:10:25.813203+00:00",
+  "generated_at": "2026-12-24T19:40:40.727124+00:00",
   "departure": "KNDZ",
   "airports": {
     "KBFM": {
@@ -69,15 +69,15 @@
       "observation_time": 1798138560
     },
     "KMAI": {
-      "raw_metar": "SPECI KMAI 241901Z AUTO VRB04KT 2 1/2SM +RA BR SCT060 OVC075 06/04 A2998 RMK AO1 LTG DSNT SE P0003 T00610044 $",
-      "flight_category": "IFR",
-      "visibility_sm": 2.5,
-      "visibility_display": "2.5 SM",
-      "ceiling_ft_agl": 7500.0,
-      "ceiling_display": "7,500 ft AGL",
-      "wind_display": "VRB @ 4 kt",
-      "altimeter_display": "29.98 inHg",
-      "observation_time": 1798138860
+      "raw_metar": "SPECI KMAI 241916Z AUTO 00000KT 5SM RA BR FEW060 BKN080 OVC095 06/04 A2997 RMK AO1 P0007 T00610044 $",
+      "flight_category": "MVFR",
+      "visibility_sm": 5.0,
+      "visibility_display": "5 SM",
+      "ceiling_ft_agl": 8000.0,
+      "ceiling_display": "8,000 ft AGL",
+      "wind_display": "Calm",
+      "altimeter_display": "29.97 inHg",
+      "observation_time": 1798139760
     },
     "KMOB": {
       "raw_metar": "METAR KMOB 241856Z 31007G17KT 10SM BKN110 06/M02 A3007 RMK AO2 SLP181 T00611022 $",
@@ -123,17 +123,6 @@
       "altimeter_display": "30.03 inHg",
       "observation_time": 1798138380
     },
-    "KPQL": {
-      "raw_metar": "METAR KPQL 241853Z 33007KT 10SM OVC110 07/M01 A3008 RMK AO2 SLP186 T00721011",
-      "flight_category": "VFR",
-      "visibility_sm": 10.0,
-      "visibility_display": "10+ SM",
-      "ceiling_ft_agl": 11000.0,
-      "ceiling_display": "11,000 ft AGL",
-      "wind_display": "330\u00b0 @ 7 kt",
-      "altimeter_display": "30.08 inHg",
-      "observation_time": 1798138380
-    },
     "KTLH": {
       "raw_metar": "METAR KTLH 241853Z 31012KT 10SM FEW040 OVC060 09/08 A2995 RMK AO2 LTG DSNT W RAE34 SLP140 P0001 T00940078",
       "flight_category": "VFR",
@@ -143,6 +132,17 @@
       "ceiling_display": "6,000 ft AGL",
       "wind_display": "310\u00b0 @ 12 kt",
       "altimeter_display": "29.95 inHg",
+      "observation_time": 1798138380
+    },
+    "KPQL": {
+      "raw_metar": "METAR KPQL 241853Z 33007KT 10SM OVC110 07/M01 A3008 RMK AO2 SLP186 T00721011",
+      "flight_category": "VFR",
+      "visibility_sm": 10.0,
+      "visibility_display": "10+ SM",
+      "ceiling_ft_agl": 11000.0,
+      "ceiling_display": "11,000 ft AGL",
+      "wind_display": "330\u00b0 @ 7 kt",
+      "altimeter_display": "30.08 inHg",
       "observation_time": 1798138380
     }
   },
