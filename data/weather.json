@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T01:10:22.311594+00:00",
+  "generated_at": "2026-12-26T01:40:20.105834+00:00",
   "departure": "KNDZ",
   "airports": {
     "KBFM": {
@@ -10,6 +10,17 @@
       "ceiling_ft_agl": null,
       "ceiling_display": "No BKN/OVC ceiling reported",
       "wind_display": "220\u00b0 @ 5 kt",
+      "altimeter_display": "30.48 inHg",
+      "observation_time": 1798246380
+    },
+    "KCEW": {
+      "raw_metar": "METAR KCEW 260053Z AUTO 00000KT 10SM CLR 01/M01 A3048 RMK AO2 SLP324 T00061006",
+      "flight_category": "VFR",
+      "visibility_sm": 10.0,
+      "visibility_display": "10+ SM",
+      "ceiling_ft_agl": null,
+      "ceiling_display": "No BKN/OVC ceiling reported",
+      "wind_display": "Calm",
       "altimeter_display": "30.48 inHg",
       "observation_time": 1798246380
     },
@@ -34,17 +45,6 @@
       "wind_display": "Calm",
       "altimeter_display": "30.46 inHg",
       "observation_time": 1798246380
-    },
-    "KHSA": {
-      "raw_metar": "METAR KHSA 260050Z 00000KT 10SM FEW 032 SCT042 01/00 A3046",
-      "flight_category": "VFR",
-      "visibility_sm": 10.0,
-      "visibility_display": "10+ SM",
-      "ceiling_ft_agl": null,
-      "ceiling_display": "No BKN/OVC ceiling reported",
-      "wind_display": "Calm",
-      "altimeter_display": "30.46 inHg",
-      "observation_time": 1798246200
     },
     "KJKA": {
       "raw_metar": "METAR KJKA 260055Z 00000KT 10SM CLR 03/00 A3046",
@@ -134,16 +134,16 @@
       "altimeter_display": "30.47 inHg",
       "observation_time": 1798246380
     },
-    "KCEW": {
-      "raw_metar": "METAR KCEW 260053Z AUTO 00000KT 10SM CLR 01/M01 A3048 RMK AO2 SLP324 T00061006",
+    "KHSA": {
+      "raw_metar": "METAR KHSA 260050Z 00000KT 10SM FEW 032 SCT042 01/00 A3046",
       "flight_category": "VFR",
       "visibility_sm": 10.0,
       "visibility_display": "10+ SM",
       "ceiling_ft_agl": null,
       "ceiling_display": "No BKN/OVC ceiling reported",
       "wind_display": "Calm",
-      "altimeter_display": "30.48 inHg",
-      "observation_time": 1798246380
+      "altimeter_display": "30.46 inHg",
+      "observation_time": 1798246200
     }
   },
   "tafs": {
