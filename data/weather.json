@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T12:10:25.871593+00:00",
+  "generated_at": "2026-12-26T12:40:24.843443+00:00",
   "departure": "KNDZ",
   "airports": {
     "KBFM": {
@@ -58,15 +58,15 @@
       "observation_time": 1798249800
     },
     "KJKA": {
-      "raw_metar": "METAR KJKA 261155Z AUTO 04005KT 10SM BKN039 03/M02 A3044 RMK AO2",
+      "raw_metar": "METAR KJKA 261215Z AUTO VRB03KT 10SM SCT039 03/M02 A3044 RMK AO2",
       "flight_category": "VFR",
       "visibility_sm": 10.0,
       "visibility_display": "10+ SM",
-      "ceiling_ft_agl": 3900.0,
-      "ceiling_display": "3,900 ft AGL",
-      "wind_display": "040\u00b0 @ 5 kt",
+      "ceiling_ft_agl": null,
+      "ceiling_display": "No BKN/OVC ceiling reported",
+      "wind_display": "VRB @ 3 kt",
       "altimeter_display": "30.44 inHg",
-      "observation_time": 1798286100
+      "observation_time": 1798287300
     },
     "KMAI": {
       "raw_metar": "METAR KMAI 261153Z AUTO 00000KT 10SM CLR M02/M03 A3047 RMK AO1 SLP318 T10221033 11006 21022 53008 $",
@@ -88,6 +88,17 @@
       "ceiling_display": "No BKN/OVC ceiling reported",
       "wind_display": "040\u00b0 @ 3 kt",
       "altimeter_display": "30.46 inHg",
+      "observation_time": 1798286160
+    },
+    "KNDZ": {
+      "raw_metar": "METAR KNDZ 261156Z AUTO 04004KT 10SM M01/M04 A3047 RMK AO2 SLP306 T10061044 10000 21028 53011 PWINO FZRANO $",
+      "flight_category": "VFR",
+      "visibility_sm": 10.0,
+      "visibility_display": "10+ SM",
+      "ceiling_ft_agl": null,
+      "ceiling_display": "No BKN/OVC ceiling reported",
+      "wind_display": "040\u00b0 @ 4 kt",
+      "altimeter_display": "30.47 inHg",
       "observation_time": 1798286160
     },
     "KNPA": {
@@ -133,17 +144,6 @@
       "wind_display": "Calm",
       "altimeter_display": "30.47 inHg",
       "observation_time": 1798285980
-    },
-    "KNDZ": {
-      "raw_metar": "METAR KNDZ 261156Z AUTO 04004KT 10SM M01/M04 A3047 RMK AO2 SLP306 T10061044 10000 21028 53011 PWINO FZRANO $",
-      "flight_category": "VFR",
-      "visibility_sm": 10.0,
-      "visibility_display": "10+ SM",
-      "ceiling_ft_agl": null,
-      "ceiling_display": "No BKN/OVC ceiling reported",
-      "wind_display": "040\u00b0 @ 4 kt",
-      "altimeter_display": "30.47 inHg",
-      "observation_time": 1798286160
     }
   },
   "tafs": {
