@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T01:10:27.517193+00:00",
+  "generated_at": "2026-12-27T01:40:16.806669+00:00",
   "departure": "KNDZ",
   "airports": {
     "KBFM": {
@@ -159,49 +159,6 @@
     "matches": [],
     "active_sigmets": [
       {
-        "label": "WSUS33 KKCI 270055\nMKCW WST 270055\nCONVECTIVE SIGMET 2W\nVALID UNTIL 0155Z\nCA OR AND CSTL WTRS\nFROM 70WNW OED-20WSW OED-10N FOT-70WNW OED\nAREA EMBD TS MOV FROM 25035KT. TOPS TO FL260.",
-        "geometry": {
-          "type": "Polygon",
-          "coordinates": [
-            [
-              [
-                -124.384,
-                42.907
-              ],
-              [
-                -123.324,
-                42.349
-              ],
-              [
-                -124.23,
-                40.836
-              ],
-              [
-                -124.384,
-                42.907
-              ]
-            ]
-          ]
-        },
-        "properties": {
-          "icaoId": "KKCI",
-          "airSigmetType": "SIGMET",
-          "alphaChar": "",
-          "hazard": "CONVECTIVE",
-          "seriesId": "2W",
-          "validTimeFrom": "2026-12-27T00:55:00.000Z",
-          "validTimeTo": "2026-12-27T01:55:00.000Z",
-          "severity": 5,
-          "altitudeHi1": 26000,
-          "altitudeHi2": 26000,
-          "altitudeLow1": null,
-          "altitudeLow2": null,
-          "movementDir": 250,
-          "movementSpd": 35,
-          "rawAirSigmet": "WSUS33 KKCI 270055\nMKCW WST 270055\nCONVECTIVE SIGMET 2W\nVALID UNTIL 0155Z\nCA OR AND CSTL WTRS\nFROM 70WNW OED-20WSW OED-10N FOT-70WNW OED\nAREA EMBD TS MOV FROM 25035KT. TOPS TO FL260."
-        }
-      },
-      {
         "label": "WSUS32 KKCI 270055\nMKCC WST 270055\nCONVECTIVE SIGMET 1C\nVALID UNTIL 0155Z\nLA AR TX\nFROM 60ESE RZC-40NE ELD-40S EIC-30SW TXK-30NE FSM-60ESE RZC\nAREA TS MOV FROM 26030KT. TOPS TO FL310.",
         "geometry": {
           "type": "Polygon",
@@ -253,7 +210,54 @@
         }
       },
       {
-        "label": "WSUS33 KKCI 270055\nMKCW WST 270055\nCONVECTIVE SIGMET 1W\nVALID UNTIL 0155Z\nOR WA AND CSTL WTRS\nFROM 40N SEA-50SSE BTG-60N ONP-30N HQM-40N SEA\nAREA EMBD TS MOV FROM 24040KT. TOPS TO FL290.",
+        "label": "WSUS33 KKCI 270121\nMKCW WST 270121\nCONVECTIVE SIGMET 3W\nVALID UNTIL 0155Z\nOR AND CSTL WTRS\nFROM 30ENE ONP-20WSW EUG-40SW ONP-10NNE ONP-30ENE ONP\nAREA EMBD TS MOV FROM 25040KT. TOPS TO FL290.\n...SPECIAL...",
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                -123.413,
+                44.773
+              ],
+              [
+                -123.646,
+                43.989
+              ],
+              [
+                -124.715,
+                44.108
+              ],
+              [
+                -123.972,
+                44.734
+              ],
+              [
+                -123.413,
+                44.773
+              ]
+            ]
+          ]
+        },
+        "properties": {
+          "icaoId": "KKCI",
+          "airSigmetType": "SIGMET",
+          "alphaChar": "",
+          "hazard": "CONVECTIVE",
+          "seriesId": "3W",
+          "validTimeFrom": "2026-12-27T01:21:00.000Z",
+          "validTimeTo": "2026-12-27T01:55:00.000Z",
+          "severity": 5,
+          "altitudeHi1": 29000,
+          "altitudeHi2": 29000,
+          "altitudeLow1": null,
+          "altitudeLow2": null,
+          "movementDir": 250,
+          "movementSpd": 40,
+          "rawAirSigmet": "WSUS33 KKCI 270121\nMKCW WST 270121\nCONVECTIVE SIGMET 3W\nVALID UNTIL 0155Z\nOR AND CSTL WTRS\nFROM 30ENE ONP-20WSW EUG-40SW ONP-10NNE ONP-30ENE ONP\nAREA EMBD TS MOV FROM 25040KT. TOPS TO FL290.\n...SPECIAL..."
+        }
+      },
+      {
+        "label": "WSUS33 KKCI 270121\nMKCW WST 270121\nCONVECTIVE SIGMET 1W\nVALID UNTIL 0155Z\nOR WA AND CSTL WTRS\nFROM 40N SEA-50SSE BTG-60N ONP-30N HQM-40N SEA\nAREA EMBD TS MOV FROM 24040KT. TOPS TO FL290.",
         "geometry": {
           "type": "Polygon",
           "coordinates": [
@@ -287,7 +291,7 @@
           "alphaChar": "",
           "hazard": "CONVECTIVE",
           "seriesId": "1W",
-          "validTimeFrom": "2026-12-27T00:55:00.000Z",
+          "validTimeFrom": "2026-12-27T01:21:00.000Z",
           "validTimeTo": "2026-12-27T01:55:00.000Z",
           "severity": 5,
           "altitudeHi1": 29000,
@@ -296,7 +300,50 @@
           "altitudeLow2": null,
           "movementDir": 240,
           "movementSpd": 40,
-          "rawAirSigmet": "WSUS33 KKCI 270055\nMKCW WST 270055\nCONVECTIVE SIGMET 1W\nVALID UNTIL 0155Z\nOR WA AND CSTL WTRS\nFROM 40N SEA-50SSE BTG-60N ONP-30N HQM-40N SEA\nAREA EMBD TS MOV FROM 24040KT. TOPS TO FL290."
+          "rawAirSigmet": "WSUS33 KKCI 270121\nMKCW WST 270121\nCONVECTIVE SIGMET 1W\nVALID UNTIL 0155Z\nOR WA AND CSTL WTRS\nFROM 40N SEA-50SSE BTG-60N ONP-30N HQM-40N SEA\nAREA EMBD TS MOV FROM 24040KT. TOPS TO FL290."
+        }
+      },
+      {
+        "label": "WSUS33 KKCI 270121\nMKCW WST 270121\nCONVECTIVE SIGMET 2W\nVALID UNTIL 0155Z\nCA OR AND CSTL WTRS\nFROM 70WNW OED-20WSW OED-10N FOT-70WNW OED\nAREA EMBD TS MOV FROM 25035KT. TOPS TO FL260.",
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                -124.384,
+                42.907
+              ],
+              [
+                -123.324,
+                42.349
+              ],
+              [
+                -124.23,
+                40.836
+              ],
+              [
+                -124.384,
+                42.907
+              ]
+            ]
+          ]
+        },
+        "properties": {
+          "icaoId": "KKCI",
+          "airSigmetType": "SIGMET",
+          "alphaChar": "",
+          "hazard": "CONVECTIVE",
+          "seriesId": "2W",
+          "validTimeFrom": "2026-12-27T01:21:00.000Z",
+          "validTimeTo": "2026-12-27T01:55:00.000Z",
+          "severity": 5,
+          "altitudeHi1": 26000,
+          "altitudeHi2": 26000,
+          "altitudeLow1": null,
+          "altitudeLow2": null,
+          "movementDir": 250,
+          "movementSpd": 35,
+          "rawAirSigmet": "WSUS33 KKCI 270121\nMKCW WST 270121\nCONVECTIVE SIGMET 2W\nVALID UNTIL 0155Z\nCA OR AND CSTL WTRS\nFROM 70WNW OED-20WSW OED-10N FOT-70WNW OED\nAREA EMBD TS MOV FROM 25035KT. TOPS TO FL260."
         }
       }
     ]
