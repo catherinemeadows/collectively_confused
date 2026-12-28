@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T01:10:26.716454+00:00",
+  "generated_at": "2026-12-28T01:40:27.390949+00:00",
   "departure": "KNDZ",
   "airports": {
     "KBFM": {
@@ -47,15 +47,15 @@
       "observation_time": 1798419180
     },
     "KHSA": {
-      "raw_metar": "METAR KHSA 272350Z 34005KT 10SM SCT034 09/06 A3018",
+      "raw_metar": "METAR KHSA 280050Z 00000KT 7SM SCT030 06/05 A3021",
       "flight_category": "VFR",
-      "visibility_sm": 10.0,
-      "visibility_display": "10+ SM",
+      "visibility_sm": 7.0,
+      "visibility_display": "7 SM",
       "ceiling_ft_agl": null,
       "ceiling_display": "No BKN/OVC ceiling reported",
-      "wind_display": "340\u00b0 @ 5 kt",
-      "altimeter_display": "30.18 inHg",
-      "observation_time": 1798415400
+      "wind_display": "Calm",
+      "altimeter_display": "30.21 inHg",
+      "observation_time": 1798419000
     },
     "KJKA": {
       "raw_metar": "METAR KJKA 280059Z 32005G13KT 10SM FEW037 12/08 A3016",
@@ -67,6 +67,17 @@
       "wind_display": "320\u00b0 @ 5 kt G13",
       "altimeter_display": "30.16 inHg",
       "observation_time": 1798419540
+    },
+    "KMAI": {
+      "raw_metar": "METAR KMAI 280053Z AUTO 31005KT 10SM OVC033 12/08 A3010 RMK AO1 SLP193 T01220083 $",
+      "flight_category": "VFR",
+      "visibility_sm": 10.0,
+      "visibility_display": "10+ SM",
+      "ceiling_ft_agl": 3300.0,
+      "ceiling_display": "3,300 ft AGL",
+      "wind_display": "310\u00b0 @ 5 kt",
+      "altimeter_display": "30.10 inHg",
+      "observation_time": 1798419180
     },
     "KMOB": {
       "raw_metar": "METAR KMOB 280056Z 31004KT 10SM SCT035 09/06 A3019 RMK AO2 SLP223 T00940056",
@@ -132,17 +143,6 @@
       "ceiling_display": "4,100 ft AGL",
       "wind_display": "Calm",
       "altimeter_display": "30.08 inHg",
-      "observation_time": 1798419180
-    },
-    "KMAI": {
-      "raw_metar": "METAR KMAI 280053Z AUTO 31005KT 10SM OVC033 12/08 A3010 RMK AO1 SLP193 T01220083 $",
-      "flight_category": "VFR",
-      "visibility_sm": 10.0,
-      "visibility_display": "10+ SM",
-      "ceiling_ft_agl": 3300.0,
-      "ceiling_display": "3,300 ft AGL",
-      "wind_display": "310\u00b0 @ 5 kt",
-      "altimeter_display": "30.10 inHg",
       "observation_time": 1798419180
     }
   },
