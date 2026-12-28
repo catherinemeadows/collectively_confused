@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T16:10:33.549756+00:00",
+  "generated_at": "2026-12-28T16:41:55.435994+00:00",
   "departure": "KNDZ",
   "airports": {
     "KBFM": {
@@ -36,15 +36,15 @@
       "observation_time": 1798473180
     },
     "KGPT": {
-      "raw_metar": "METAR KGPT 281553Z 01009KT 10SM CLR 09/04 A3023 RMK AO2 SLP236 T00890039",
+      "raw_metar": "SPECI KGPT 281625Z 02006KT 10SM SCT021 09/03 A3022 RMK AO2 T00940033",
       "flight_category": "VFR",
       "visibility_sm": 10.0,
       "visibility_display": "10+ SM",
       "ceiling_ft_agl": null,
       "ceiling_display": "No BKN/OVC ceiling reported",
-      "wind_display": "010\u00b0 @ 9 kt",
-      "altimeter_display": "30.23 inHg",
-      "observation_time": 1798473180
+      "wind_display": "020\u00b0 @ 6 kt",
+      "altimeter_display": "30.22 inHg",
+      "observation_time": 1798475100
     },
     "KHSA": {
       "raw_metar": "METAR KHSA 281550Z 04004KT 10SM SCT050 09/04 A3024",
@@ -148,7 +148,7 @@
   },
   "tafs": {
     "KNSE": {
-      "raw_taf": "TAF AMD KNSE 232200Z 2323/2415 20015G20KT 8000 RA BR VCTS SCT005 BKN015CB OVC050 550005 QNH2956INS FM240200 28008KT 9999 SCT015 BKN100 510005 QNH2972INS TEMPO 2402/2408 30012G20KT 6000 RA BR SCT008 BKN030 OVC090 FM241000 33012G20KT 9999 SCT025 BKN120 540005 QNH2990INS LAST NO AMDS AFT 2323 NEXT 2807 AUTOMATED SENSOR METWATCH 2323 TIL 2812 TX22/2321Z TN05/2413Z AMD 2230 FN20095"
+      "raw_taf": "TAF KNSE 281500Z 2815/2915 36008KT 9999 BKN025 QNH3014INS TEMPO 2815/2817 01010G16KT SCT025 BECMG 2817/2818 33006KT 9999 SCT025 QNH3005INS FM290400 28006KT 9999 FEW020 QNH3006INS FM291000 31005KT 9999 FEW008 SCT025 QNH3007INS TX14/2321Z TN01/2411Z FN20071"
     },
     "KNDZ": {
       "raw_taf": "TAF unavailable"
@@ -361,8 +361,9 @@
     ]
   },
   "severe_weather_watches": {
-    "status": "CLEAR",
+    "status": "UNKNOWN",
     "matches": [],
-    "active_watches": []
+    "active_watches": [],
+    "message": "Unable to retrieve watch data."
   }
 }
