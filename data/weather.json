@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T07:10:25.807023+00:00",
+  "generated_at": "2026-12-28T07:40:21.461231+00:00",
   "departure": "KNDZ",
   "airports": {
     "KBFM": {
@@ -58,15 +58,15 @@
       "observation_time": 1798422600
     },
     "KJKA": {
-      "raw_metar": "METAR KJKA 280655Z AUTO 00000KT 10SM FEW027 07/05 A3016 RMK AO2",
+      "raw_metar": "METAR KJKA 280715Z AUTO 33004KT 10SM CLR 07/05 A3016 RMK AO2",
       "flight_category": "VFR",
       "visibility_sm": 10.0,
       "visibility_display": "10+ SM",
       "ceiling_ft_agl": null,
       "ceiling_display": "No BKN/OVC ceiling reported",
-      "wind_display": "Calm",
+      "wind_display": "330\u00b0 @ 4 kt",
       "altimeter_display": "30.16 inHg",
-      "observation_time": 1798440900
+      "observation_time": 1798442100
     },
     "KMAI": {
       "raw_metar": "METAR KMAI 280653Z AUTO 36006KT 10SM OVC030 10/04 A3010 RMK AO1 SLP191 T01000044 $",
@@ -124,31 +124,31 @@
       "observation_time": 1798440780
     },
     "KPQL": {
-      "raw_metar": "SPECI KPQL 280700Z AUTO 00000KT 1 1/2SM BR CLR 04/04 A3018 RMK AO2 VIS 1/2V5 T00390039",
-      "flight_category": "IFR",
-      "visibility_sm": 1.5,
-      "visibility_display": "1.5 SM",
+      "raw_metar": "SPECI KPQL 280715Z AUTO 00000KT 3SM BR CLR 04/04 A3019 RMK AO2 T00390039",
+      "flight_category": "MVFR",
+      "visibility_sm": 3.0,
+      "visibility_display": "3 SM",
       "ceiling_ft_agl": null,
       "ceiling_display": "No BKN/OVC ceiling reported",
       "wind_display": "Calm",
-      "altimeter_display": "30.18 inHg",
-      "observation_time": 1798441200
+      "altimeter_display": "30.19 inHg",
+      "observation_time": 1798442100
     },
     "KTLH": {
-      "raw_metar": "METAR KTLH 280653Z AUTO 35006KT 10SM SCT021 OVC027 10/08 A3009 RMK AO2 SLP187 T01000078 $",
-      "flight_category": "MVFR",
+      "raw_metar": "SPECI KTLH 280732Z AUTO 34004KT 10SM SCT026 09/07 A3007 RMK AO2 T00890067 $",
+      "flight_category": "VFR",
       "visibility_sm": 10.0,
       "visibility_display": "10+ SM",
-      "ceiling_ft_agl": 2700.0,
-      "ceiling_display": "2,700 ft AGL",
-      "wind_display": "350\u00b0 @ 6 kt",
-      "altimeter_display": "30.09 inHg",
-      "observation_time": 1798440780
+      "ceiling_ft_agl": null,
+      "ceiling_display": "No BKN/OVC ceiling reported",
+      "wind_display": "340\u00b0 @ 4 kt",
+      "altimeter_display": "30.07 inHg",
+      "observation_time": 1798443120
     }
   },
   "tafs": {
     "KNSE": {
-      "raw_taf": "TAF AMD KNSE 232200Z 2323/2415 20015G20KT 8000 RA BR VCTS SCT005 BKN015CB OVC050 550005 QNH2956INS FM240200 28008KT 9999 SCT015 BKN100 510005 QNH2972INS TEMPO 2402/2408 30012G20KT 6000 RA BR SCT008 BKN030 OVC090 FM241000 33012G20KT 9999 SCT025 BKN120 540005 QNH2990INS LAST NO AMDS AFT 2323 NEXT 2807 AUTOMATED SENSOR METWATCH 2323 TIL 2812 TX22/2321Z TN05/2413Z AMD 2230 FN20095"
+      "raw_taf": "TAF KNSE 280700Z 2807/2907 36008G13KT 9999 FEW045 QNH3010INS BECMG 2814/2816 VRB06KT 9999 SKC QNH3008IN AUTOMATED SENSOR METWATCH 2807 TIL 2812 TX22/2321Z TN05/2413Z FN00290"
     },
     "KNDZ": {
       "raw_taf": "TAF unavailable"
