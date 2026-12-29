@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T15:11:06.807820+00:00",
+  "generated_at": "2026-12-29T15:40:28.199288+00:00",
   "departure": "KNDZ",
   "airports": {
     "KBFM": {
@@ -46,16 +46,27 @@
       "altimeter_display": "30.19 inHg",
       "observation_time": 1798555980
     },
-    "KJKA": {
-      "raw_metar": "METAR KJKA 291455Z 30004KT 10SM CLR 09/06 A3017",
+    "KHSA": {
+      "raw_metar": "METAR KHSA 291450Z 00000KT 10SM CLR 06/05 A3020",
       "flight_category": "VFR",
       "visibility_sm": 10.0,
       "visibility_display": "10+ SM",
       "ceiling_ft_agl": null,
       "ceiling_display": "No BKN/OVC ceiling reported",
-      "wind_display": "300\u00b0 @ 4 kt",
-      "altimeter_display": "30.17 inHg",
-      "observation_time": 1798556100
+      "wind_display": "Calm",
+      "altimeter_display": "30.20 inHg",
+      "observation_time": 1798555800
+    },
+    "KMAI": {
+      "raw_metar": "METAR KMAI 291453Z AUTO 31006KT 10SM CLR 07/04 A3012 RMK AO1 SLP200 T00720039 51010",
+      "flight_category": "VFR",
+      "visibility_sm": 10.0,
+      "visibility_display": "10+ SM",
+      "ceiling_ft_agl": null,
+      "ceiling_display": "No BKN/OVC ceiling reported",
+      "wind_display": "310\u00b0 @ 6 kt",
+      "altimeter_display": "30.12 inHg",
+      "observation_time": 1798555980
     },
     "KMOB": {
       "raw_metar": "METAR KMOB 291456Z 24003KT 10SM CLR 07/04 A3018 RMK AO2 SLP222 T00670039 53018",
@@ -101,17 +112,6 @@
       "altimeter_display": "30.16 inHg",
       "observation_time": 1798555980
     },
-    "KPQL": {
-      "raw_metar": "METAR KPQL 291453Z 00000KT 10SM CLR 06/04 A3019 RMK AO2 SLP225 T00610044 53018",
-      "flight_category": "VFR",
-      "visibility_sm": 10.0,
-      "visibility_display": "10+ SM",
-      "ceiling_ft_agl": null,
-      "ceiling_display": "No BKN/OVC ceiling reported",
-      "wind_display": "Calm",
-      "altimeter_display": "30.19 inHg",
-      "observation_time": 1798555980
-    },
     "KTLH": {
       "raw_metar": "METAR KTLH 291453Z 30005KT 10SM FEW110 08/04 A3013 RMK AO2 SLP203 T00780039 51019 $",
       "flight_category": "VFR",
@@ -123,32 +123,32 @@
       "altimeter_display": "30.13 inHg",
       "observation_time": 1798555980
     },
-    "KHSA": {
-      "raw_metar": "METAR KHSA 291450Z 00000KT 10SM CLR 06/05 A3020",
+    "KJKA": {
+      "raw_metar": "METAR KJKA 291455Z 30004KT 10SM CLR 09/06 A3017",
+      "flight_category": "VFR",
+      "visibility_sm": 10.0,
+      "visibility_display": "10+ SM",
+      "ceiling_ft_agl": null,
+      "ceiling_display": "No BKN/OVC ceiling reported",
+      "wind_display": "300\u00b0 @ 4 kt",
+      "altimeter_display": "30.17 inHg",
+      "observation_time": 1798556100
+    },
+    "KPQL": {
+      "raw_metar": "METAR KPQL 291453Z 00000KT 10SM CLR 06/04 A3019 RMK AO2 SLP225 T00610044 53018",
       "flight_category": "VFR",
       "visibility_sm": 10.0,
       "visibility_display": "10+ SM",
       "ceiling_ft_agl": null,
       "ceiling_display": "No BKN/OVC ceiling reported",
       "wind_display": "Calm",
-      "altimeter_display": "30.20 inHg",
-      "observation_time": 1798555800
-    },
-    "KMAI": {
-      "raw_metar": "METAR KMAI 291453Z AUTO 31006KT 10SM CLR 07/04 A3012 RMK AO1 SLP200 T00720039 51010",
-      "flight_category": "VFR",
-      "visibility_sm": 10.0,
-      "visibility_display": "10+ SM",
-      "ceiling_ft_agl": null,
-      "ceiling_display": "No BKN/OVC ceiling reported",
-      "wind_display": "310\u00b0 @ 6 kt",
-      "altimeter_display": "30.12 inHg",
+      "altimeter_display": "30.19 inHg",
       "observation_time": 1798555980
     }
   },
   "tafs": {
     "KNSE": {
-      "raw_taf": "TAF KNSE 290600Z 2907/3007 33005G13KT 9999 FEW200 QNH3005INS AUTOMATED SENSOR METWATCH 2907 TIL 2912 TX14/2920Z TN04/2911Z FN00332"
+      "raw_taf": "TAF KNSE 291500Z 2915/3015 30006KT 9999 FEW250 QNH3008INS TEMPO 2917/2922 32012G18KT FM292300 VRB06KT 9999 BKN250 QNH3011INS FM301000 04005KT 9999 FEW100 BKN250 QNH3020INS TEMPO 3011/3013 6000 BR TX15/2920Z TN01/3011Z FN20071"
     },
     "KNDZ": {
       "raw_taf": "TAF unavailable"
