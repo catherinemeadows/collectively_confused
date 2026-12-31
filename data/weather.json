@@ -1,7 +1,18 @@
 {
-  "generated_at": "2026-12-31T01:10:19.439828+00:00",
+  "generated_at": "2026-12-31T01:40:44.895445+00:00",
   "departure": "KNDZ",
   "airports": {
+    "KBFM": {
+      "raw_metar": "METAR KBFM 310053Z 01005KT 10SM CLR 11/03 A3024 RMK AO2 SLP238 T01060028",
+      "flight_category": "VFR",
+      "visibility_sm": 10.0,
+      "visibility_display": "10+ SM",
+      "ceiling_ft_agl": null,
+      "ceiling_display": "No BKN/OVC ceiling reported",
+      "wind_display": "010\u00b0 @ 5 kt",
+      "altimeter_display": "30.24 inHg",
+      "observation_time": 1798678380
+    },
     "KCEW": {
       "raw_metar": "METAR KCEW 310053Z AUTO 00000KT 10SM CLR 06/03 A3025 RMK AO2 SLP244 T00610033",
       "flight_category": "VFR",
@@ -112,17 +123,6 @@
       "altimeter_display": "30.22 inHg",
       "observation_time": 1798678380
     },
-    "KPQL": {
-      "raw_metar": "METAR KPQL 310053Z 00000KT 10SM CLR 08/07 A3021 RMK AO2 SLP233 T00780067",
-      "flight_category": "VFR",
-      "visibility_sm": 10.0,
-      "visibility_display": "10+ SM",
-      "ceiling_ft_agl": null,
-      "ceiling_display": "No BKN/OVC ceiling reported",
-      "wind_display": "Calm",
-      "altimeter_display": "30.21 inHg",
-      "observation_time": 1798678380
-    },
     "KTLH": {
       "raw_metar": "METAR KTLH 310053Z 35003KT 10SM CLR 06/01 A3021 RMK AO2 SLP231 T00560011 $",
       "flight_category": "VFR",
@@ -134,15 +134,15 @@
       "altimeter_display": "30.21 inHg",
       "observation_time": 1798678380
     },
-    "KBFM": {
-      "raw_metar": "METAR KBFM 310053Z 01005KT 10SM CLR 11/03 A3024 RMK AO2 SLP238 T01060028",
+    "KPQL": {
+      "raw_metar": "METAR KPQL 310053Z 00000KT 10SM CLR 08/07 A3021 RMK AO2 SLP233 T00780067",
       "flight_category": "VFR",
       "visibility_sm": 10.0,
       "visibility_display": "10+ SM",
       "ceiling_ft_agl": null,
       "ceiling_display": "No BKN/OVC ceiling reported",
-      "wind_display": "010\u00b0 @ 5 kt",
-      "altimeter_display": "30.24 inHg",
+      "wind_display": "Calm",
+      "altimeter_display": "30.21 inHg",
       "observation_time": 1798678380
     }
   },
